@@ -15,14 +15,6 @@
     {
       "name": "Indrakanti, Vamsi",
       "affiliation": "Vellore Institute of Technology, Vellore, India"
-    },
-    {
-      "name": "Pushparaj, Jagalingam",
-      "affiliation": "Vellore Institute of Technology, Vellore, India"
-    },
-    {
-      "name": "Chandrasekaran, Vijayanand",
-      "affiliation": "Vellore Institute of Technology, Vellore, India"
     }
   ],
   "description": "Reproduction package for ruler attribution of low-resolution Gupta Archer coins. It contains experiment source, frozen evaluation partitions, anatomical annotations, reference predictions, and tools for verifying archived results. The reproducibility status is PARTIALLY VERIFIED. Archived metrics were verified, and the frozen reruns differed from some historical predictions.",

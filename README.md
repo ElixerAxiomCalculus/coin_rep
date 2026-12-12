@@ -182,5 +182,5 @@ Figure 1 uses data acquired from the original dataset. Run `generate-figures --a
 
 ## Citation and rights
 
-Use [CITATION.cff](CITATION.cff) to cite this package. The authors approved the MIT licence for the original project software. [Licensing and third-party notices](LICENSING.md) describes the scope of that approval. No dataset images, external checkpoint weights or DINOv2 source are included.
+The software creators are Sayak Mondal, Lakshyajeet Narsinghani, and Vamsi Indrakanti. Use [CITATION.cff](CITATION.cff) to cite this package. The authors approved the MIT licence for the original project software. [Licensing and third-party notices](LICENSING.md) describes the scope of that approval. No dataset images, external checkpoint weights or DINOv2 source are included.
 
