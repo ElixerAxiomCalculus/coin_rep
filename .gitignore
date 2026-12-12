@@ -1,0 +1,46 @@
+# Downloaded datasets, model files, and local experiment output
+/generated/
+/data/
+/datasets/
+/downloads/
+/models/
+/checkpoints/
+/outputs/
+/runs/
+*.tif
+*.tiff
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.safetensors
+
+# Python environments, caches, and local builds
+/.venv*/
+/venv/
+/env/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+/build/
+/dist/
+/*.egg-info/
+
+# Editor settings, OS metadata, and temporary files
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.tmp
+*~
+~$*
+/tmp/
+/temp/

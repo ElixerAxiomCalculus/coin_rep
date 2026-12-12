@@ -1,3 +1,6 @@
+.gitattributes
+.gitignore
+.zenodo.json
 CITATION.cff
 Features Engineering v2/gupta_finalization.py
 Features Engineering v2/head/production_v1/manual_heads_160.csv

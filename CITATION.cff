@@ -1,8 +1,22 @@
-﻿cff-version: 1.2.0
-message: Cite this software using the metadata below. Creators are proposed and subject to approval before release.
-title: Reproduction package for numismatically informed dual-view feature fusion for ruler attribution of low-resolution Gupta Archer coins
+cff-version: 1.2.0
+message: "Use this draft citation to review the proposed software creators for version 1.0.0. Creator approval is pending."
+title: Numismatically informed dual-view feature fusion for ruler attribution of low-resolution Gupta Archer coins
 type: software
 version: 1.0.0
+repository-code: https://github.com/ElixerAxiomCalculus/coin_rep
+abstract: >-
+  Reproduction package for ruler attribution of low-resolution Gupta Archer coins. It
+  contains experiment source, frozen evaluation partitions, anatomical annotations,
+  reference predictions, and tools for verifying archived results. The reproducibility
+  status is PARTIALLY VERIFIED. Archived metrics were verified, and the frozen reruns
+  differed from some historical predictions.
+keywords:
+  - Gupta Archer coins
+  - numismatics
+  - ruler attribution
+  - dual-view feature fusion
+  - low-resolution image classification
+  - reproducibility
 authors:
   - family-names: Mondal
     given-names: Sayak
