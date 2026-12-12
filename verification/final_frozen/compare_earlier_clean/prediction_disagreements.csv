@@ -1,0 +1,34 @@
+experiment,key,archived,generated,archived_top3,generated_top3
+evaluate-stage2,V12_LOCKED / 11 / 1 / G0386_34f45ccecaf5,Kumaragupta II,Kumaragupta II,Kumaragupta II | Narasimhagupta I | Later Gupta and Hunic King,Kumaragupta II | Narasimhagupta I | Chandragupta II
+evaluate-stage2,V12_LOCKED / 11 / 2 / G0026_0498dd831db8,Samudragupta,Chandragupta II,Samudragupta | Chandragupta II | Chandragupta I,Chandragupta II | Samudragupta | Chandragupta I
+evaluate-stage2,V12_LOCKED / 23 / 1 / G0106_09477054a7f0,Chandragupta II,Chandragupta II,Chandragupta II | Kumaragupta I | Skandagupta,Chandragupta II | Kumaragupta I | Kumaragupta II
+evaluate-stage2,V12_LOCKED / 23 / 1 / G0140_f57c2282108f,Chandragupta II,Chandragupta II,Chandragupta II | Samudragupta | Kumaragupta I,Chandragupta II | Samudragupta | Chandragupta III
+evaluate-stage2,V12_LOCKED / 23 / 2 / G0151_7e2743fdc480,Chandragupta II,Chandragupta II,Chandragupta II | Vishnugupta | Samacharadeva,Chandragupta II | Samacharadeva | Vishnugupta
+evaluate-stage2,V12_LOCKED / 23 / 2 / G0301_545cb29bd3c8,Chandragupta II,Chandragupta II,Chandragupta II | Narasimhagupta I | Kumaragupta I,Chandragupta II | Kumaragupta I | Narasimhagupta I
+evaluate-stage2,V12_LOCKED / 23 / 2 / G0379_9258e73932d1,Chandragupta II,Chandragupta II,Chandragupta II | Vishnugupta | Narasimhagupta II,Chandragupta II | Narasimhagupta II | Vishnugupta
+evaluate-stage2,V12_LOCKED / 23 / 2 / G0482_bc4ea4f66107,Skandagupta,Kumaragupta I,Skandagupta | Kumaragupta I | Chandragupta II,Kumaragupta I | Skandagupta | Chandragupta II
+evaluate-stage2,V12_LOCKED / 37 / 1 / G0470_5076c2758530,Skandagupta,Skandagupta,Skandagupta | Chandragupta II | Kumaragupta III,Skandagupta | Kumaragupta III | Chandragupta II
+evaluate-stage2,V12_LOCKED / 37 / 2 / G0057_b21e6326cf5e,Chandragupta II,Chandragupta II,Chandragupta II | Budhagupta | Chandragupta III,Chandragupta II | Budhagupta | Kumaragupta I
+evaluate-stage2,V12_LOCKED / 53 / 1 / G0336_6233a236063e,Chandragupta II,Chandragupta II,Chandragupta II | Kumaragupta I | Narasimhagupta I,Chandragupta II | Kumaragupta I | Skandagupta
+evaluate-stage2,V12_LOCKED / 71 / 2 / G0088_834f33df1e89,Chandragupta II,Chandragupta II,Chandragupta II | Samacharadeva | Narasimhagupta I,Chandragupta II | Narasimhagupta I | Samacharadeva
+evaluate-stage2,V16_DINO_FIXED_50 / 23 / 1 / G0396_4a6b6975107e,Vishnugupta,Vishnugupta,Vishnugupta | Chandragupta III | Narasimhagupta II,Vishnugupta | Chandragupta III | Jayagupta
+evaluate-stage2,V16_DINO_FIXED_50 / 23 / 2 / G0187_9279905482cf,Chandragupta II,Chandragupta II,Chandragupta II | Skandagupta | Kumaragupta I,Chandragupta II | Skandagupta | Samudragupta
+evaluate-stage2,V16_DINO_FIXED_50 / 23 / 2 / G0384_15caff2bc5ba,Chandragupta II,Budhagupta,Chandragupta II | Budhagupta | Narasimhagupta I,Budhagupta | Chandragupta II | Narasimhagupta I
+evaluate-stage2,V16_DINO_FIXED_50 / 23 / 2 / G0404_170e49ce07dd,Samacharadeva,Jayagupta,Samacharadeva | Jayagupta | Parakramaditya,Jayagupta | Samacharadeva | Parakramaditya
+evaluate-stage2,V16_DINO_FIXED_50 / 37 / 2 / G0287_031e53b13058,Jayagupta,Jayagupta,Jayagupta | Samudragupta | Budhagupta,Jayagupta | Samudragupta | Chandragupta II
+evaluate-stage2,V16_DINO_FIXED_50 / 53 / 1 / G0151_7e2743fdc480,Chandragupta I,Chandragupta II,Chandragupta I | Chandragupta II | Vishnugupta,Chandragupta II | Chandragupta I | Vishnugupta
+evaluate-stage2,V18_A_B14_DENSE_50 / 23 / 1 / G0115_2c0acc0c3dc1,Vishnugupta,Vishnugupta,Vishnugupta | Chandragupta II | Kumaragupta I,Vishnugupta | Chandragupta II | Jayagupta
+evaluate-stage2,V18_A_B14_DENSE_50 / 23 / 1 / G0376_cefe0b76b8bb,Narasimhagupta I,Narasimhagupta I,Narasimhagupta I | Vainyagupta | Later Gupta and Hunic King,Narasimhagupta I | Vainyagupta | Chandragupta II
+evaluate-stage2,V18_A_B14_DENSE_50 / 53 / 2 / G0062_d011c7b58232,Chandragupta II,Chandragupta II,Chandragupta II | Samudragupta | Kumaragupta I,Chandragupta II | Kumaragupta I | Samudragupta
+evaluate-stage2,V18_A_B14_DENSE_50 / 53 / 2 / G0343_252c60628af3,Kumaragupta III,Kumaragupta I,Kumaragupta III | Kumaragupta I | Chandragupta II,Kumaragupta I | Kumaragupta III | Chandragupta II
+evaluate-stage2,V18_A_B14_DENSE_50 / 71 / 2 / G0010_e70de4fa727c,Chandragupta I,Chandragupta I,Chandragupta I | Chandragupta II | Kumaragupta I,Chandragupta I | Kumaragupta I | Chandragupta II
+evaluate-stage2,V18_B_ROT5_B14_50 / 11 / 1 / G0505_e7e034d49032,Narasimhagupta II,Kumaragupta III,Narasimhagupta II | Kumaragupta III | Vishnugupta,Kumaragupta III | Narasimhagupta II | Vishnugupta
+evaluate-stage2,V18_B_ROT5_B14_50 / 71 / 1 / G0369_2f2c67111fbe,Later Gupta and Hunic King,Later Gupta and Hunic King,Later Gupta and Hunic King | Chandragupta II | Budhagupta,Later Gupta and Hunic King | Chandragupta II | Narasimhagupta I
+evaluate-stage2,V18_G_DUAL_DINO_SB_50 / 37 / 2 / G0358_3516980cc5f7,Chandragupta II,Chandragupta II,Chandragupta II | Kumaragupta II | Later Gupta and Hunic King,Chandragupta II | Kumaragupta II | Narasimhagupta I
+evaluate-stage2,V18_G_DUAL_DINO_SB_50 / 37 / 2 / G0442_2fada5f30bd8,Samudragupta,Samudragupta,Samudragupta | Chandragupta II | Chandragupta I,Samudragupta | Chandragupta I | Chandragupta II
+evaluate-stage2,V18_G_DUAL_DINO_SB_50 / 53 / 1 / G0282_588fce8aa18c,Kumaragupta I,Kumaragupta I,Kumaragupta I | Later Gupta and Hunic King | Budhagupta,Kumaragupta I | Later Gupta and Hunic King | Chandragupta II
+evaluate-stage2,V18_I_QUAD_BACKBONE_50 / 23 / 2 / G0269_3483846fabb3,Chandragupta II,Chandragupta II,Chandragupta II | Chandragupta III | Kumaragupta II,Chandragupta II | Chandragupta III | Kumaragupta I
+evaluate-stage2,V18_I_QUAD_BACKBONE_50 / 37 / 1 / G0343_252c60628af3,Kumaragupta I,Kumaragupta I,Kumaragupta I | Chandragupta II | Vishnugupta,Kumaragupta I | Chandragupta II | Narasimhagupta I
+evaluate-stage2,V18_I_QUAD_BACKBONE_50 / 37 / 2 / G0244_ff0fd11c36ed,Samudragupta,Samudragupta,Samudragupta | Chandragupta II | Kumaragupta II,Samudragupta | Chandragupta II | Chandragupta I
+evaluate-stage2,V18_J_FULL_BALANCED_HYBRID / 11 / 2 / G0092_f6dca4a8eb21,Chandragupta II,Chandragupta II,Chandragupta II | Skandagupta | Kumaragupta I,Chandragupta II | Skandagupta | Chandragupta III
+evaluate-stage2,V18_J_FULL_BALANCED_HYBRID / 53 / 2 / G0505_e7e034d49032,Kumaragupta III,Kumaragupta III,Kumaragupta III | Ghatotkachagupta | Narasimhagupta II,Kumaragupta III | Narasimhagupta II | Ghatotkachagupta

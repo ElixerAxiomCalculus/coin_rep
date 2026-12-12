@@ -1,0 +1,22 @@
+﻿cff-version: 1.2.0
+message: Cite this software using the metadata below. Creators are proposed and subject to approval before release.
+title: Reproduction package for numismatically informed dual-view feature fusion for ruler attribution of low-resolution Gupta Archer coins
+type: software
+version: 1.0.0
+authors:
+  - family-names: Mondal
+    given-names: Sayak
+    affiliation: Vellore Institute of Technology, Vellore, India
+  - family-names: Narsinghani
+    given-names: Lakshyajeet
+    affiliation: Vellore Institute of Technology, Vellore, India
+  - family-names: Indrakanti
+    given-names: Vamsi
+    affiliation: Vellore Institute of Technology, Vellore, India
+  - family-names: Pushparaj
+    given-names: Jagalingam
+    affiliation: Vellore Institute of Technology, Vellore, India
+  - family-names: Chandrasekaran
+    given-names: Vijayanand
+    affiliation: Vellore Institute of Technology, Vellore, India
+

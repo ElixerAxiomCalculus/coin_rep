@@ -1,0 +1,21 @@
+profile,method,metric,lower,upper
+V12_LOCKED,class-stratified percentile bootstrap,macro_f1_present_classes,0.4901958026145426,0.6243935794014576
+V12_LOCKED,class-stratified percentile bootstrap,balanced_accuracy_present_classes,0.6041860857818305,0.6886672576832151
+V12_LOCKED,class-stratified percentile bootstrap,accuracy,0.6185567010309279,0.7731958762886598
+V12_LOCKED,class-stratified percentile bootstrap,top3_accuracy,0.865979381443299,0.9587628865979382
+V16_DINO_FIXED_50,class-stratified percentile bootstrap,macro_f1_present_classes,0.3846536759561773,0.5428751548041931
+V16_DINO_FIXED_50,class-stratified percentile bootstrap,balanced_accuracy_present_classes,0.48506585612968595,0.5957588230327592
+V16_DINO_FIXED_50,class-stratified percentile bootstrap,accuracy,0.6288659793814433,0.7731958762886598
+V16_DINO_FIXED_50,class-stratified percentile bootstrap,top3_accuracy,0.8762886597938144,0.9587628865979382
+V18_H_TRI_DINO_SBL_50,class-stratified percentile bootstrap,macro_f1_present_classes,0.5602722802832963,0.692212006014527
+V18_H_TRI_DINO_SBL_50,class-stratified percentile bootstrap,balanced_accuracy_present_classes,0.6335444106720703,0.7205842620736238
+V18_H_TRI_DINO_SBL_50,class-stratified percentile bootstrap,accuracy,0.6907216494845361,0.8350515463917526
+V18_H_TRI_DINO_SBL_50,class-stratified percentile bootstrap,top3_accuracy,0.8969072164948454,0.9896907216494846
+V18_J_FULL_BALANCED_HYBRID,class-stratified percentile bootstrap,macro_f1_present_classes,0.5840982221008594,0.701262588837033
+V18_J_FULL_BALANCED_HYBRID,class-stratified percentile bootstrap,balanced_accuracy_present_classes,0.6341865079365079,0.7172678149273893
+V18_J_FULL_BALANCED_HYBRID,class-stratified percentile bootstrap,accuracy,0.6907216494845361,0.8350515463917526
+V18_J_FULL_BALANCED_HYBRID,class-stratified percentile bootstrap,top3_accuracy,0.8865979381443299,0.979381443298969
+V12_LOCKED,Wilson,accuracy,0.5929541644404,0.7739584172765066
+V16_DINO_FIXED_50,Wilson,accuracy,0.603692047836377,0.7830536464057676
+V18_H_TRI_DINO_SBL_50,Wilson,accuracy,0.6692591230575402,0.8364852463360335
+V18_J_FULL_BALANCED_HYBRID,Wilson,accuracy,0.6692591230575402,0.8364852463360335

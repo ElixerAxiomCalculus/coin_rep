@@ -1,0 +1,79 @@
+{
+  "split_sha256": "295629959934fe16cba364a3c24d6dfa4c88c8caa96c1a3beb177baa93c441fc",
+  "by_ruler": {
+    "Budhagupta": {
+      "development": 4,
+      "reserved": 1
+    },
+    "Chandragupta I": {
+      "development": 20,
+      "reserved": 5
+    },
+    "Chandragupta II": {
+      "development": 190,
+      "reserved": 47
+    },
+    "Chandragupta III": {
+      "development": 14,
+      "reserved": 3
+    },
+    "Ghatotkachagupta": {
+      "development": 2,
+      "reserved": 0
+    },
+    "Jayagupta": {
+      "development": 6,
+      "reserved": 1
+    },
+    "Kumaragupta I": {
+      "development": 50,
+      "reserved": 12
+    },
+    "Kumaragupta II": {
+      "development": 6,
+      "reserved": 1
+    },
+    "Kumaragupta III": {
+      "development": 6,
+      "reserved": 1
+    },
+    "Later Gupta and Hunic King": {
+      "development": 6,
+      "reserved": 1
+    },
+    "Narasimhagupta I": {
+      "development": 15,
+      "reserved": 4
+    },
+    "Narasimhagupta II": {
+      "development": 4,
+      "reserved": 1
+    },
+    "Parakramaditya": {
+      "development": 3,
+      "reserved": 0
+    },
+    "Samacharadeva": {
+      "development": 4,
+      "reserved": 0
+    },
+    "Samudragupta": {
+      "development": 31,
+      "reserved": 8
+    },
+    "Skandagupta": {
+      "development": 35,
+      "reserved": 9
+    },
+    "Vainyagupta": {
+      "development": 3,
+      "reserved": 0
+    },
+    "Vishnugupta": {
+      "development": 11,
+      "reserved": 3
+    }
+  },
+  "reserved_ruler_count": 14,
+  "source_map_available": false
+}

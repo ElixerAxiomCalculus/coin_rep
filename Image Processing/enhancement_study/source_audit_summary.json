@@ -1,0 +1,13 @@
+{
+  "raw_specimens": 507,
+  "ruler_classes": 18,
+  "sizes": {
+    "(256, 128)": 507
+  },
+  "old_left_file_matches": 161,
+  "old_right_file_matches": 161,
+  "old_expected_filename_collisions": 0,
+  "selected_specimens": 507,
+  "old_output": "highres_output",
+  "input": "data"
+}

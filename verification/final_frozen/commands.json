@@ -1,0 +1,63 @@
+[
+  {
+    "experiment": "evaluate-stage2",
+    "command_arguments_path_redacted": [
+      "python",
+      "-B",
+      "-u",
+      "reproduce.py",
+      "evaluate-stage2",
+      "--no-cache",
+      "--batch-size",
+      "16",
+      "--data-dir",
+      "<ACQUIRED_TIFF_DIR>",
+      "--prepared-dir",
+      "<PREPARED_IMAGE_DIR>",
+      "--model-dir",
+      "<PINNED_MODEL_DIR>",
+      "--output-dir",
+      "<FINAL_OUTPUT_DIR>"
+    ],
+    "working_directory": "reproduce/",
+    "environment_overrides": {
+      "PYTHONIOENCODING": "utf-8"
+    },
+    "log": "evaluate-stage2.log",
+    "exit_code": 0,
+    "raw_console_sha256": "128d7c5fe2d2df69ffa2e47f6de48c17d20b920290768175b0a5923cbb2e62ae",
+    "included_console_sha256": "3b9046ac87b7139ae4108157ead3ecc8192a562bfe0755ccb75722bec7988e4e",
+    "console_text_lines": 1379
+  },
+  {
+    "experiment": "evaluate-reserve",
+    "command_arguments_path_redacted": [
+      "python",
+      "-B",
+      "-u",
+      "reproduce.py",
+      "evaluate-reserve",
+      "--no-cache",
+      "--batch-size",
+      "16",
+      "--data-dir",
+      "<ACQUIRED_TIFF_DIR>",
+      "--prepared-dir",
+      "<PREPARED_IMAGE_DIR>",
+      "--model-dir",
+      "<PINNED_MODEL_DIR>",
+      "--output-dir",
+      "<FINAL_OUTPUT_DIR>",
+      "--acknowledge-reused-reserve"
+    ],
+    "working_directory": "reproduce/",
+    "environment_overrides": {
+      "PYTHONIOENCODING": "utf-8"
+    },
+    "log": "evaluate-reserve.log",
+    "exit_code": 0,
+    "raw_console_sha256": "2db37aa735a37287e1b0e7ba3710fd6a2917cbfb0e3120fe5e76901e4ae71040",
+    "included_console_sha256": "8d371890e1fe3945ba0a9f792092214c43cbbf45e04af8219ec335f37f74cb3c",
+    "console_text_lines": 1546
+  }
+]

@@ -1,0 +1,345 @@
+CITATION.cff
+Features Engineering v2/gupta_finalization.py
+Features Engineering v2/head/production_v1/manual_heads_160.csv
+Features Engineering v2/head_detector_v2.py
+Features Engineering v2/head_refinement_h3b.py
+Features Engineering v2/parts/annotation_datasets_v1/combined_annotation_index.csv
+Features Engineering v2/parts/annotation_datasets_v1/obverse/arrow/annotation_manifest.csv
+Features Engineering v2/parts/annotation_datasets_v1/obverse/bow/annotation_manifest.csv
+Features Engineering v2/parts/annotation_datasets_v1/obverse/chestplate/annotation_manifest.csv
+Features Engineering v2/parts/annotation_datasets_v1/reverse/goddess_figure/annotation_manifest.csv
+Features Engineering v2/parts/annotation_datasets_v1/reverse/left_hand_item/annotation_manifest.csv
+Features Engineering v2/parts/annotation_datasets_v1/reverse/right_hand_item/annotation_manifest.csv
+Features Engineering v2/parts/annotation_datasets_v1/shared_specimen_split.csv
+Features Engineering v2/parts/annotation_datasets_v1/validation_report.json
+Features Engineering v2/preprocessing_integration.py
+Features Engineering v2/v10_head_classification.py
+Features Engineering v2/v11_part_ablation.py
+Features Engineering v2/v12_multiclass_classifier.py
+Features Engineering v2/v16_research.py
+Features Engineering v2/v16_research/audit_v1/audit.json
+Features Engineering v2/v16_research/audit_v1/class_distribution.csv
+Features Engineering v2/v16_research/audit_v1/exact_duplicate_groups.csv
+Features Engineering v2/v16_research/audit_v1/near_duplicate_candidates.csv
+Features Engineering v2/v16_research/split/development_specimens.csv
+Features Engineering v2/v16_research/split/near_duplicate_candidates.csv
+Features Engineering v2/v16_research/split/reserved_specimens.csv
+Features Engineering v2/v16_research/split/split_manifest.json
+Features Engineering v2/v16_research/split/split_statistics.json
+Features Engineering v2/v17_research.py
+Features Engineering v2/v18_holdout_evaluation.py
+Features Engineering v2/v18_multiscale_pyramid.py
+Features Engineering v2/v18_research.py
+Image Processing/classification_ablation.py
+Image Processing/enhancement_study/source_audit.csv
+Image Processing/enhancement_study/source_audit_summary.json
+Image Processing/enhancement_study/variant_manifest.csv
+Image Processing/pipeline_v2.py
+Image Processing/src/realesrgan_compat.py
+Image Processing/src/super_resolution.py
+LICENSING.md
+PACKAGE_CHECKSUMS.sha256
+PATCH_NOTES.md
+PUBLIC_ARCHIVE_ALLOWLIST.txt
+README.md
+RELEASE_AUDIT.md
+REPRODUCIBILITY.md
+method.json
+provenance/annotations.json
+provenance/comparison_policy.json
+provenance/development_folds.csv
+provenance/environment.json
+provenance/file_inventory.csv
+provenance/final_execution_source.json
+provenance/historical_v12_seedfix_environment.json
+provenance/input_fingerprints.csv
+provenance/model_fingerprints.json
+provenance/source_checksums.sha256
+provenance/source_commit.txt
+publication/figure_2_category_distribution.png
+publication/figure_2_category_distribution.svg
+publication/figure_3_architecture.png
+publication/figure_3_architecture.svg
+publication/figure_4_development_confusion.png
+publication/figure_4_development_confusion.svg
+publication/supplement/archived_metric_verification.json
+publication/supplement/dataset_partition_distribution.csv
+publication/supplement/evaluation_v1_fold_metrics.csv
+publication/supplement/evaluation_v1_per_category.csv
+publication/supplement/evaluation_v1_seed_means.csv
+publication/supplement/evaluation_v1_summary_metrics.csv
+publication/supplement/evaluation_v2_fold_metrics.csv
+publication/supplement/evaluation_v2_per_category.csv
+publication/supplement/evaluation_v2_seed_means.csv
+publication/supplement/evaluation_v2_summary_metrics.csv
+publication/supplement/fusion_coefficients.csv
+publication/supplement/holdout_evaluation_paired.csv
+publication/supplement/holdout_evaluation_per_category.csv
+publication/supplement/holdout_evaluation_uncertainty.csv
+publication/supplement/image_classification_ablation_fold_metrics.csv
+publication/supplement/image_classification_ablation_summary_metrics.csv
+publication/supplement/preprocessing_comparison_fold_metrics.csv
+publication/supplement/preprocessing_comparison_per_category.csv
+publication/supplement/preprocessing_comparison_summary_metrics.csv
+reference_results/evaluation_v1/config.json
+reference_results/evaluation_v1/confusion_matrices/DINO_B14_REG_DENSE.csv
+reference_results/evaluation_v1/confusion_matrices/DINO_S14_PAIR.csv
+reference_results/evaluation_v1/confusion_matrices/V12_LOCKED.csv
+reference_results/evaluation_v1/confusion_matrices/V16_DINO_FIXED_50.csv
+reference_results/evaluation_v1/confusion_matrices/V18_A_B14_DENSE_50.csv
+reference_results/evaluation_v1/confusion_matrices/V18_B_ROT5_B14_50.csv
+reference_results/evaluation_v1/confusion_matrices/V18_C_LEGEND_CORRIDOR.csv
+reference_results/evaluation_v1/confusion_matrices/V18_D_MICRO_METALLIC.csv
+reference_results/evaluation_v1/confusion_matrices/V18_E_TEMPERED_MARGIN.csv
+reference_results/evaluation_v1/confusion_matrices/V18_F_FULL_HYBRID.csv
+reference_results/evaluation_v1/fold_metrics.csv
+reference_results/evaluation_v1/folds/seed11_fold1.json
+reference_results/evaluation_v1/folds/seed11_fold1.metrics.csv
+reference_results/evaluation_v1/folds/seed11_fold1.predictions.csv
+reference_results/evaluation_v1/folds/seed11_fold2.json
+reference_results/evaluation_v1/folds/seed11_fold2.metrics.csv
+reference_results/evaluation_v1/folds/seed11_fold2.predictions.csv
+reference_results/evaluation_v1/folds/seed23_fold1.json
+reference_results/evaluation_v1/folds/seed23_fold1.metrics.csv
+reference_results/evaluation_v1/folds/seed23_fold1.predictions.csv
+reference_results/evaluation_v1/folds/seed23_fold2.json
+reference_results/evaluation_v1/folds/seed23_fold2.metrics.csv
+reference_results/evaluation_v1/folds/seed23_fold2.predictions.csv
+reference_results/evaluation_v1/folds/seed37_fold1.json
+reference_results/evaluation_v1/folds/seed37_fold1.metrics.csv
+reference_results/evaluation_v1/folds/seed37_fold1.predictions.csv
+reference_results/evaluation_v1/folds/seed37_fold2.json
+reference_results/evaluation_v1/folds/seed37_fold2.metrics.csv
+reference_results/evaluation_v1/folds/seed37_fold2.predictions.csv
+reference_results/evaluation_v1/folds/seed53_fold1.json
+reference_results/evaluation_v1/folds/seed53_fold1.metrics.csv
+reference_results/evaluation_v1/folds/seed53_fold1.predictions.csv
+reference_results/evaluation_v1/folds/seed53_fold2.json
+reference_results/evaluation_v1/folds/seed53_fold2.metrics.csv
+reference_results/evaluation_v1/folds/seed53_fold2.predictions.csv
+reference_results/evaluation_v1/folds/seed71_fold1.json
+reference_results/evaluation_v1/folds/seed71_fold1.metrics.csv
+reference_results/evaluation_v1/folds/seed71_fold1.predictions.csv
+reference_results/evaluation_v1/folds/seed71_fold2.json
+reference_results/evaluation_v1/folds/seed71_fold2.metrics.csv
+reference_results/evaluation_v1/folds/seed71_fold2.predictions.csv
+reference_results/evaluation_v1/paired_deltas_vs_v16.csv
+reference_results/evaluation_v1/paired_seed_means.csv
+reference_results/evaluation_v1/per_ruler_metrics.csv
+reference_results/evaluation_v1/summary_metrics.csv
+reference_results/evaluation_v1/test_predictions.csv
+reference_results/evaluation_v2/config.json
+reference_results/evaluation_v2/confusion_matrices/CONVNEXT_BASE_ROT5.csv
+reference_results/evaluation_v2/confusion_matrices/DINO_L14_REG_ROT5.csv
+reference_results/evaluation_v2/confusion_matrices/V12_LOCKED.csv
+reference_results/evaluation_v2/confusion_matrices/V16_DINO_FIXED_50.csv
+reference_results/evaluation_v2/confusion_matrices/V18_A_B14_DENSE_50.csv
+reference_results/evaluation_v2/confusion_matrices/V18_B_ROT5_B14_50.csv
+reference_results/evaluation_v2/confusion_matrices/V18_G_DUAL_DINO_SB_50.csv
+reference_results/evaluation_v2/confusion_matrices/V18_H_TRI_DINO_SBL_50.csv
+reference_results/evaluation_v2/confusion_matrices/V18_I_QUAD_BACKBONE_50.csv
+reference_results/evaluation_v2/confusion_matrices/V18_J_FULL_BALANCED_HYBRID.csv
+reference_results/evaluation_v2/fold_metrics.csv
+reference_results/evaluation_v2/folds/seed11_fold1.json
+reference_results/evaluation_v2/folds/seed11_fold1.metrics.csv
+reference_results/evaluation_v2/folds/seed11_fold1.predictions.csv
+reference_results/evaluation_v2/folds/seed11_fold2.json
+reference_results/evaluation_v2/folds/seed11_fold2.metrics.csv
+reference_results/evaluation_v2/folds/seed11_fold2.predictions.csv
+reference_results/evaluation_v2/folds/seed23_fold1.json
+reference_results/evaluation_v2/folds/seed23_fold1.metrics.csv
+reference_results/evaluation_v2/folds/seed23_fold1.predictions.csv
+reference_results/evaluation_v2/folds/seed23_fold2.json
+reference_results/evaluation_v2/folds/seed23_fold2.metrics.csv
+reference_results/evaluation_v2/folds/seed23_fold2.predictions.csv
+reference_results/evaluation_v2/folds/seed37_fold1.json
+reference_results/evaluation_v2/folds/seed37_fold1.metrics.csv
+reference_results/evaluation_v2/folds/seed37_fold1.predictions.csv
+reference_results/evaluation_v2/folds/seed37_fold2.json
+reference_results/evaluation_v2/folds/seed37_fold2.metrics.csv
+reference_results/evaluation_v2/folds/seed37_fold2.predictions.csv
+reference_results/evaluation_v2/folds/seed53_fold1.json
+reference_results/evaluation_v2/folds/seed53_fold1.metrics.csv
+reference_results/evaluation_v2/folds/seed53_fold1.predictions.csv
+reference_results/evaluation_v2/folds/seed53_fold2.json
+reference_results/evaluation_v2/folds/seed53_fold2.metrics.csv
+reference_results/evaluation_v2/folds/seed53_fold2.predictions.csv
+reference_results/evaluation_v2/folds/seed71_fold1.json
+reference_results/evaluation_v2/folds/seed71_fold1.metrics.csv
+reference_results/evaluation_v2/folds/seed71_fold1.predictions.csv
+reference_results/evaluation_v2/folds/seed71_fold2.json
+reference_results/evaluation_v2/folds/seed71_fold2.metrics.csv
+reference_results/evaluation_v2/folds/seed71_fold2.predictions.csv
+reference_results/evaluation_v2/paired_deltas_vs_v16.csv
+reference_results/evaluation_v2/paired_seed_means.csv
+reference_results/evaluation_v2/per_ruler_metrics.csv
+reference_results/evaluation_v2/summary_metrics.csv
+reference_results/evaluation_v2/test_predictions.csv
+reference_results/holdout_evaluation/confusion_matrix_V12_LOCKED.csv
+reference_results/holdout_evaluation/confusion_matrix_V16_DINO_FIXED_50.csv
+reference_results/holdout_evaluation/confusion_matrix_V18_H_TRI_DINO_SBL_50.csv
+reference_results/holdout_evaluation/confusion_matrix_V18_J_FULL_BALANCED_HYBRID.csv
+reference_results/holdout_evaluation/metrics.csv
+reference_results/holdout_evaluation/metrics.json
+reference_results/holdout_evaluation/per_ruler_metrics.csv
+reference_results/holdout_evaluation/predictions.csv
+reference_results/image_classification_ablation/fold_metrics.csv
+reference_results/image_classification_ablation/paired_fold_deltas_vs_raw.csv
+reference_results/image_classification_ablation/paired_summary_vs_raw.csv
+reference_results/image_classification_ablation/run_config.json
+reference_results/image_classification_ablation/summary_metrics.csv
+reference_results/image_quality/metrics_per_view.csv
+reference_results/image_quality/metrics_summary.csv
+reference_results/image_quality/run_summary.json
+reference_results/preprocessing_comparison/config.json
+reference_results/preprocessing_comparison/confusion_P0_RAW_FULL.csv
+reference_results/preprocessing_comparison/confusion_P1_CLAHE_DEEP.csv
+reference_results/preprocessing_comparison/confusion_P2_CLAHE_FULL.csv
+reference_results/preprocessing_comparison/fold_metrics.csv
+reference_results/preprocessing_comparison/paired_fold_deltas_vs_P0.csv
+reference_results/preprocessing_comparison/paired_summary_vs_P0.csv
+reference_results/preprocessing_comparison/per_class_recall.csv
+reference_results/preprocessing_comparison/per_class_recall_changes.csv
+reference_results/preprocessing_comparison/summary_metrics.csv
+reference_results/preprocessing_comparison/test_predictions.csv
+reproduce.py
+reprolib/data.py
+reprolib/figures.py
+reprolib/files.py
+reprolib/protocol.py
+reprolib/release.py
+reprolib/results.py
+reprolib/runtime.py
+reprolib/smoke.py
+requirements-esrgan.txt
+requirements-opencv.txt
+requirements.txt
+tests/test_hardening.py
+tests/test_reproduction.py
+verification/clean_runs/evaluate-image-ablation/execution_provenance.json
+verification/clean_runs/evaluate-image-ablation/results/fold_metrics.csv
+verification/clean_runs/evaluate-image-ablation/results/summary_metrics.csv
+verification/clean_runs/evaluate-preprocessing/execution_provenance.json
+verification/clean_runs/evaluate-preprocessing/results/fold_metrics.csv
+verification/clean_runs/evaluate-preprocessing/results/per_class_recall.csv
+verification/clean_runs/evaluate-preprocessing/results/summary_metrics.csv
+verification/clean_runs/evaluate-preprocessing/results/test_predictions.csv
+verification/clean_runs/evaluate-reserve/execution_provenance.json
+verification/clean_runs/evaluate-reserve/results/metrics.csv
+verification/clean_runs/evaluate-reserve/results/metrics.json
+verification/clean_runs/evaluate-reserve/results/per_ruler_metrics.csv
+verification/clean_runs/evaluate-reserve/results/predictions.csv
+verification/clean_runs/evaluate-stage1/execution_provenance.json
+verification/clean_runs/evaluate-stage1/results/fold_metrics.csv
+verification/clean_runs/evaluate-stage1/results/per_ruler_metrics.csv
+verification/clean_runs/evaluate-stage1/results/summary_metrics.csv
+verification/clean_runs/evaluate-stage1/results/test_predictions.csv
+verification/clean_runs/evaluate-stage2/execution_provenance.json
+verification/clean_runs/evaluate-stage2/results/fold_metrics.csv
+verification/clean_runs/evaluate-stage2/results/per_ruler_metrics.csv
+verification/clean_runs/evaluate-stage2/results/summary_metrics.csv
+verification/clean_runs/evaluate-stage2/results/test_predictions.csv
+verification/comparison/comparison.json
+verification/comparison/metric_differences.csv
+verification/comparison/prediction_disagreements.csv
+verification/data_verification.json
+verification/dataset_archive.json
+verification/final_frozen/checks/compare_final_against_archive.log
+verification/final_frozen/checks/compare_final_against_earlier.log
+verification/final_frozen/checks/portable_check_results.json
+verification/final_frozen/checks/unit_tests.log
+verification/final_frozen/checks/verify_data.log
+verification/final_frozen/checks/verify_package.log
+verification/final_frozen/checks/verify_reference.log
+verification/final_frozen/checks/verify_source.log
+verification/final_frozen/commands.json
+verification/final_frozen/compare_archive/comparison.json
+verification/final_frozen/compare_archive/metric_differences.csv
+verification/final_frozen/compare_archive/prediction_disagreements.csv
+verification/final_frozen/compare_earlier_clean/comparison.json
+verification/final_frozen/compare_earlier_clean/metric_differences.csv
+verification/final_frozen/compare_earlier_clean/prediction_disagreements.csv
+verification/final_frozen/comparison_hardening_check.json
+verification/final_frozen/earlier_evidence_preservation.json
+verification/final_frozen/evaluate-reserve_v18j_vs_archive_decisions.csv
+verification/final_frozen/evaluate-reserve_v18j_vs_earlier_clean_decisions.csv
+verification/final_frozen/evaluate-stage2_v18j_vs_archive_decisions.csv
+verification/final_frozen/evaluate-stage2_v18j_vs_earlier_clean_decisions.csv
+verification/final_frozen/independent_final_reaggregation.json
+verification/final_frozen/logs/evaluate-reserve.log
+verification/final_frozen/logs/evaluate-stage2.log
+verification/final_frozen/observed_host_runtime.json
+verification/final_frozen/preprocessing_integrity/optional_checkpoint_verification.json
+verification/final_frozen/preprocessing_integrity/prepared_input_fingerprints.csv
+verification/final_frozen/preprocessing_integrity/rejected_unprepared_variant.log
+verification/final_frozen/preprocessing_integrity/variant_verification.json
+verification/final_frozen/preprocessing_integrity/verified_requested_variants.csv
+verification/final_frozen/runs/evaluate-reserve/data_verification.json
+verification/final_frozen/runs/evaluate-reserve/execution_provenance.json
+verification/final_frozen/runs/evaluate-reserve/results/confusion_matrix_V12_LOCKED.csv
+verification/final_frozen/runs/evaluate-reserve/results/confusion_matrix_V16_DINO_FIXED_50.csv
+verification/final_frozen/runs/evaluate-reserve/results/confusion_matrix_V18_H_TRI_DINO_SBL_50.csv
+verification/final_frozen/runs/evaluate-reserve/results/confusion_matrix_V18_J_FULL_BALANCED_HYBRID.csv
+verification/final_frozen/runs/evaluate-reserve/results/metrics.csv
+verification/final_frozen/runs/evaluate-reserve/results/metrics.json
+verification/final_frozen/runs/evaluate-reserve/results/per_ruler_metrics.csv
+verification/final_frozen/runs/evaluate-reserve/results/predictions.csv
+verification/final_frozen/runs/evaluate-reserve/verified_input_pixels.csv
+verification/final_frozen/runs/evaluate-stage2/data_verification.json
+verification/final_frozen/runs/evaluate-stage2/execution_provenance.json
+verification/final_frozen/runs/evaluate-stage2/results/config.json
+verification/final_frozen/runs/evaluate-stage2/results/confusion_matrices/CONVNEXT_BASE_ROT5.csv
+verification/final_frozen/runs/evaluate-stage2/results/confusion_matrices/DINO_L14_REG_ROT5.csv
+verification/final_frozen/runs/evaluate-stage2/results/confusion_matrices/V12_LOCKED.csv
+verification/final_frozen/runs/evaluate-stage2/results/confusion_matrices/V16_DINO_FIXED_50.csv
+verification/final_frozen/runs/evaluate-stage2/results/confusion_matrices/V18_A_B14_DENSE_50.csv
+verification/final_frozen/runs/evaluate-stage2/results/confusion_matrices/V18_B_ROT5_B14_50.csv
+verification/final_frozen/runs/evaluate-stage2/results/confusion_matrices/V18_G_DUAL_DINO_SB_50.csv
+verification/final_frozen/runs/evaluate-stage2/results/confusion_matrices/V18_H_TRI_DINO_SBL_50.csv
+verification/final_frozen/runs/evaluate-stage2/results/confusion_matrices/V18_I_QUAD_BACKBONE_50.csv
+verification/final_frozen/runs/evaluate-stage2/results/confusion_matrices/V18_J_FULL_BALANCED_HYBRID.csv
+verification/final_frozen/runs/evaluate-stage2/results/fold_metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed11_fold1.json
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed11_fold1.metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed11_fold1.predictions.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed11_fold2.json
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed11_fold2.metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed11_fold2.predictions.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed23_fold1.json
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed23_fold1.metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed23_fold1.predictions.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed23_fold2.json
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed23_fold2.metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed23_fold2.predictions.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed37_fold1.json
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed37_fold1.metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed37_fold1.predictions.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed37_fold2.json
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed37_fold2.metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed37_fold2.predictions.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed53_fold1.json
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed53_fold1.metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed53_fold1.predictions.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed53_fold2.json
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed53_fold2.metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed53_fold2.predictions.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed71_fold1.json
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed71_fold1.metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed71_fold1.predictions.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed71_fold2.json
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed71_fold2.metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/folds/seed71_fold2.predictions.csv
+verification/final_frozen/runs/evaluate-stage2/results/paired_deltas_vs_v16.csv
+verification/final_frozen/runs/evaluate-stage2/results/paired_seed_means.csv
+verification/final_frozen/runs/evaluate-stage2/results/per_ruler_metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/summary_metrics.csv
+verification/final_frozen/runs/evaluate-stage2/results/test_predictions.csv
+verification/final_frozen/runs/evaluate-stage2/verified_input_pixels.csv
+verification/final_frozen/v18j_prediction_match_counts.json
+verification/final_frozen/v18j_three_way_metrics.csv
+verification/smoke_cpu_standalone.json
+verification/smoke_cpu_standalone_provenance.json
+verification/smoke_cuda.json
+verification/smoke_cuda_provenance.json
+verification/test_outcomes.json
+verification/verified_input_pixels.csv

@@ -1,0 +1,24 @@
+{
+  "evaluate-stage2": {
+    "total": 2050,
+    "archive": {
+      "matching_top1": 2045,
+      "matching_ordered_top3": 2014
+    },
+    "earlier_clean": {
+      "matching_top1": 2050,
+      "matching_ordered_top3": 2048
+    }
+  },
+  "evaluate-reserve": {
+    "total": 97,
+    "archive": {
+      "matching_top1": 97,
+      "matching_ordered_top3": 93
+    },
+    "earlier_clean": {
+      "matching_top1": 97,
+      "matching_ordered_top3": 97
+    }
+  }
+}

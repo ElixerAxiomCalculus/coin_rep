@@ -1,0 +1,38 @@
+{
+  "status": "COCO_VALIDATED_AND_SPLIT",
+  "dataset_specimens": 507,
+  "annotated_unique_specimens": 101,
+  "obverse_annotated_specimens": 100,
+  "reverse_annotated_specimens": 100,
+  "shared_specimens": 99,
+  "annotation_boxes": 600,
+  "categories": [
+    "arrow",
+    "bow",
+    "chestplate",
+    "goddess_figure",
+    "left_hand_item",
+    "right_hand_item"
+  ],
+  "image_variant_for_annotation": "BICUBIC_CLAHE_X4",
+  "model_variant_starting_point": "CLAHE_GRAY",
+  "split_seed": 20261017,
+  "split_counts": {
+    "train": 81,
+    "test": 20
+  },
+  "original_json_sha256": {
+    "obverse": "05f9ceaa07dfc944736250f5889c06cb9c54095f88a28105ca722500222fde8b",
+    "reverse": "1bdaf8ef7d85e23b238d0909e261a3224025be7b2201e09d182cee30003668c7"
+  },
+  "variant_manifest_sha256": "91518b86ff45a7531f992ae8912197dac673bf5fd6b6665255696680b1d98d58",
+  "ruler_coverage": {
+    "Budhagupta": 5,
+    "Chandragupta I": 25,
+    "Chandragupta II": 69,
+    "Kumaragupta I": 1,
+    "Vishnugupta": 1
+  },
+  "manual_labels_have_not_been_independently_reviewed": true,
+  "detectors_have_not_been_trained": true
+}

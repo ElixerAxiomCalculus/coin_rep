@@ -1,0 +1,65 @@
+{
+  "arrow": {
+    "path": "Features Engineering v2/parts/annotation_datasets_v1/obverse/arrow/annotation_manifest.csv",
+    "frozen_file_sha256": "50efd5304788e34bb2546a60460a745f7978a5c14d8b52b27a7b0f713daa2f62",
+    "git_blob_sha256": "b3bd819cad01dc129db309a997609b81eb223522b29f79506152ac17d3abd00a",
+    "runtime_sha256": "90db6faeb282edf100c93317305f676d8ea5addda2e06e2e9727bc8f9081b669",
+    "frozen_bytes_recovered_as": "Windows CRLF archive",
+    "coordinate_and_label_rows_verified": 100,
+    "windows_archive_sha256": "50efd5304788e34bb2546a60460a745f7978a5c14d8b52b27a7b0f713daa2f62"
+  },
+  "bow": {
+    "path": "Features Engineering v2/parts/annotation_datasets_v1/obverse/bow/annotation_manifest.csv",
+    "frozen_file_sha256": "3545ddb9ea987b64b62841095dbf107123198e3275436f7b3b1c8b5cb6378ee9",
+    "git_blob_sha256": "40f3683ccef4e56cc3f3ea8978cf04499171507d620693a01d7fcdd8b103c2e2",
+    "runtime_sha256": "6a2d8f5b0842a9ea9d27b820b755d1b58421571feedfa8b35ab21e91466956b8",
+    "frozen_bytes_recovered_as": "Windows CRLF archive",
+    "coordinate_and_label_rows_verified": 100,
+    "windows_archive_sha256": "3545ddb9ea987b64b62841095dbf107123198e3275436f7b3b1c8b5cb6378ee9"
+  },
+  "chestplate": {
+    "path": "Features Engineering v2/parts/annotation_datasets_v1/obverse/chestplate/annotation_manifest.csv",
+    "frozen_file_sha256": "ab936431d770bdb324f1907201e0e7840290120113a8156c5cd6724108517b66",
+    "git_blob_sha256": "bb5544416e073db94f72e8a5a9011222d00f9cd74b425dd3ae7edbbc1a7010ff",
+    "runtime_sha256": "e4202dfcfbef4159b043f5d5d379aba6969b34d3cd078771e3c39b45cd5dd451",
+    "frozen_bytes_recovered_as": "Windows CRLF archive",
+    "coordinate_and_label_rows_verified": 100,
+    "windows_archive_sha256": "ab936431d770bdb324f1907201e0e7840290120113a8156c5cd6724108517b66"
+  },
+  "goddess_figure": {
+    "path": "Features Engineering v2/parts/annotation_datasets_v1/reverse/goddess_figure/annotation_manifest.csv",
+    "frozen_file_sha256": "5e47cfe115c6781c8dd2b1679867d722b2ac9655f9527fb955a85d5892811cc7",
+    "git_blob_sha256": "35edd3afda180708417483fb68ac252b4a0962fe0d1044d221c8205f2cc088d6",
+    "runtime_sha256": "295a377242271a3ff98c09aae8aa491361a82c5a906923ad1845d7ef1d631e5e",
+    "frozen_bytes_recovered_as": "Windows CRLF archive",
+    "coordinate_and_label_rows_verified": 100,
+    "windows_archive_sha256": "5e47cfe115c6781c8dd2b1679867d722b2ac9655f9527fb955a85d5892811cc7"
+  },
+  "left_hand_item": {
+    "path": "Features Engineering v2/parts/annotation_datasets_v1/reverse/left_hand_item/annotation_manifest.csv",
+    "frozen_file_sha256": "e366ebf05f57575a9ccf4a4f1d2d439d2c287a405e68c725213009f8db720c7c",
+    "git_blob_sha256": "437713509914bee6c016f47aa7f33bb3799ecaa6441ccd0deb4add37cce025cf",
+    "runtime_sha256": "3732199cca3e7490449712670653a4df96c18a95b76b087930f421dab4596ff8",
+    "frozen_bytes_recovered_as": "Windows CRLF archive",
+    "coordinate_and_label_rows_verified": 100,
+    "windows_archive_sha256": "e366ebf05f57575a9ccf4a4f1d2d439d2c287a405e68c725213009f8db720c7c"
+  },
+  "right_hand_item": {
+    "path": "Features Engineering v2/parts/annotation_datasets_v1/reverse/right_hand_item/annotation_manifest.csv",
+    "frozen_file_sha256": "ac8e2234eb15d9d08697ca8c9a82e0452abafc3247f70bfe3635f03f8dc4226f",
+    "git_blob_sha256": "c4793863d4c1ceae43147c92116be4c45e50c45ad6de6ae9928524ffa12b4585",
+    "runtime_sha256": "ec81c749f68936758a93089c1415396bfc0a6fd1a46c34c22b082876c9a32949",
+    "frozen_bytes_recovered_as": "Windows CRLF archive",
+    "coordinate_and_label_rows_verified": 100,
+    "windows_archive_sha256": "ac8e2234eb15d9d08697ca8c9a82e0452abafc3247f70bfe3635f03f8dc4226f"
+  },
+  "head": {
+    "path": "Features Engineering v2/head/production_v1/manual_heads_160.csv",
+    "frozen_file_sha256": "e64bfd481cbe2e951098e0b00b694c63478cbbda2f68c62ef7beb2baaac07fb1",
+    "git_blob_sha256": "8ce51a0cbadd293b51342ffcf4c2fef055ad0b11d37d62094b564cdac280e350",
+    "runtime_sha256": "e64bfd481cbe2e951098e0b00b694c63478cbbda2f68c62ef7beb2baaac07fb1",
+    "frozen_bytes_recovered_as": "Windows CRLF archive",
+    "coordinate_and_label_rows_verified": 160,
+    "windows_archive_sha256": "e64bfd481cbe2e951098e0b00b694c63478cbbda2f68c62ef7beb2baaac07fb1"
+  }
+}

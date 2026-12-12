@@ -1,0 +1,14 @@
+level,component,weight
+transformer,dinov2_vits14,0.25
+transformer,dinov2_vitb14_reg,0.4
+transformer,dinov2_vitl14_reg,0.35
+domain,resnet50,0.2
+domain,convnext_base,0.2
+domain,fan_lbp,0.22
+domain,spatial_rootsift,0.18
+domain,surface_texture_chromaticity,0.2
+anatomical,chestplate_resnet50,0.55
+anatomical,chestplate_corridor_transformer,0.45
+final,transformer,0.5
+final,domain,0.35
+final,anatomical,0.15

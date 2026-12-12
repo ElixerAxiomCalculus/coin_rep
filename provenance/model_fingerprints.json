@@ -1,0 +1,28 @@
+{
+  "historical_evidence": "reference_results/evaluation_v2/config.json; Stage 1 records the corresponding three-model subset. Reserve archive does not contain independent model fingerprints.",
+  "historical_dino_source_revision": null,
+  "portable_dino_source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "historical_state_sha256": {
+    "resnet_sha": "6221ecfb7503373babab23666f6b5e7c4b91e48d88191b7df8e3c06efeba50cc",
+    "s14_sha": "190859844203f530e178165b42ed96c811144b0c1945d8b8e8306e68e468ab48",
+    "b14_sha": "69366bd19cee297e8423d5f0a6b08977330937d9d7def3112807724f761f10dc",
+    "l14_sha": "21ebe0563fe2cda934a7b7d966ebfa7213d6785b959a5185ecb743bb1e001115",
+    "cnx_sha": "2d032b6f04cf300a9507794a59e6cb2c49ed8243c6e8d3c1687f5adb934d0524"
+  },
+  "observed_checkpoint_sha256": {
+    "resnet50-11ad3fa6.pth": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+    "convnext_base-6075fbad.pth": "6075fbad31c688f9ed013922a59daf0fc2f4dc12e6e43bc01fa840c7bd1ca2cd",
+    "dinov2_vits14_pretrain.pth": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "dinov2_vitb14_reg4_pretrain.pth": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+    "dinov2_vitl14_reg4_pretrain.pth": "36e4deffbaef061a2576705b0c36f93621e2ae20bf6274694821b0b492551b51"
+  },
+  "identifiers": {
+    "s14_sha": "facebookresearch/dinov2 dinov2_vits14 (non-registers)",
+    "b14_sha": "facebookresearch/dinov2 dinov2_vitb14_reg (four registers)",
+    "l14_sha": "facebookresearch/dinov2 dinov2_vitl14_reg (four registers)",
+    "resnet_sha": "torchvision ResNet50_Weights.IMAGENET1K_V2 with fc replaced by Identity",
+    "cnx_sha": "torchvision ConvNeXt_Base_Weights.IMAGENET1K_V1 with classifier[2] replaced by Identity"
+  },
+  "portable_checkpoint_note": "Observed SHA-256 of the acquired public checkpoint bytes. Historical records contain model-state SHA-256 only.",
+  "optional_observed_realesrgan_x4plus_sha256": "4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1"
+}

@@ -1,0 +1,176 @@
+{
+  "profile": "V18_J_FULL_BALANCED_HYBRID",
+  "representation_dimensions": {
+    "dinov2_vits14": 3072,
+    "dinov2_vitb14_reg": 6144,
+    "dinov2_vitl14_reg": 8192,
+    "resnet50": 4096,
+    "convnext_base": 2048,
+    "fan_lbp": 4096,
+    "spatial_rootsift": 1280,
+    "surface_texture_chromaticity": 1382,
+    "chestplate_resnet50": 2048,
+    "chestplate_corridor_transformer": 4608
+  },
+  "aggregate_dimensions": 36966,
+  "independent_linear_svms": true,
+  "svm": {
+    "C": 1,
+    "class_weight": "balanced",
+    "dual": true,
+    "max_iter": 50000,
+    "development_random_state": "100 * seed + fold",
+    "reserve_random_state": 20261104
+  },
+  "scores": {
+    "normalization": "per specimen across all 18 category decisions",
+    "ddof": 0,
+    "zero_std_floor": 1e-12
+  },
+  "dense_transformer": {
+    "input": [
+      518,
+      518
+    ],
+    "patch_grid": [
+      37,
+      37
+    ],
+    "foreground_threshold": 250,
+    "minimum_radial_weight": 0.25,
+    "inner_radius_lt": 0.62,
+    "outer_radius_inclusive": [
+      0.55,
+      1.05
+    ],
+    "rotations_degrees": [
+      0,
+      -6,
+      6,
+      -12,
+      12
+    ],
+    "pooling": [
+      "CLS",
+      "foreground weighted",
+      "inner",
+      "outer"
+    ],
+    "patch_size": 14,
+    "foreground_minimum_weight_radius_le": 0.98,
+    "global_input_rotation_interpolation": "OpenCV INTER_CUBIC",
+    "global_resize": "torchvision BICUBIC antialias=True",
+    "rotation_border_rgb": [
+      255,
+      255,
+      255
+    ]
+  },
+  "normalization": {
+    "imagenet_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "imagenet_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "paired_features": "L2",
+    "resnet_size": [
+      224,
+      224
+    ],
+    "convnext_size": [
+      256,
+      256
+    ]
+  },
+  "fan_lbp": {
+    "sectors": 8,
+    "bins": 256
+  },
+  "rootsift": {
+    "vocabulary_size": 64,
+    "spatial_regions": 10,
+    "fit_on_training_only": true,
+    "sift_image_size": 256,
+    "maximum_descriptors_per_view": 128,
+    "maximum_training_descriptors": 30000,
+    "inner_radius": 0.55,
+    "outer_sectors": 8,
+    "vocabulary_initializations": 3,
+    "vocabulary_batch_size": 2048,
+    "vocabulary_max_iter": 200,
+    "vocabulary_reassignment_ratio": 0.01
+  },
+  "anatomy": {
+    "view": "obverse",
+    "geometry": "training chestplate and bow annotations, fixed per fit",
+    "transformer_regions": [
+      "underarm inscription corridor",
+      "chestplate"
+    ],
+    "roi_transformer_input": [
+      336,
+      336
+    ],
+    "roi_transformer_context_factor": 1.2,
+    "roi_transformer_pool": "L2 concat of normalised CLS, patch mean, 0.5 times normalised patch maximum",
+    "combined_roi_order": [
+      "inscription corridor",
+      "chestplate"
+    ],
+    "corridor_geometry": {
+      "horizontal_margin": 4.0,
+      "chest_lower_offset": 18.0,
+      "bow_lower_offset": -4.0,
+      "chest_upper_fraction": 0.15,
+      "bow_upper_fraction": 0.2,
+      "minimum_width_height_target": 28,
+      "fallback_half_extent": 16,
+      "clip_coordinate_range": [
+        0,
+        128
+      ]
+    }
+  },
+  "fusion": {
+    "transformer": {
+      "dinov2_vits14": 0.25,
+      "dinov2_vitb14_reg": 0.4,
+      "dinov2_vitl14_reg": 0.35
+    },
+    "domain": {
+      "resnet50": 0.2,
+      "convnext_base": 0.2,
+      "fan_lbp": 0.22,
+      "spatial_rootsift": 0.18,
+      "surface_texture_chromaticity": 0.2
+    },
+    "anatomical": {
+      "chestplate_resnet50": 0.55,
+      "chestplate_corridor_transformer": 0.45
+    },
+    "final": {
+      "transformer": 0.5,
+      "domain": 0.35,
+      "anatomical": 0.15
+    }
+  },
+  "historical_execution": {
+    "default_batch_size": 16,
+    "fixed_vitl14_batch_size": 8,
+    "development_seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "cv_folds_per_seed": 2,
+    "development_size": 410,
+    "reserved_size": 97
+  }
+}

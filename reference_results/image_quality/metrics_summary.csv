@@ -1,0 +1,8 @@
+﻿variant,side_images,specimens,masked_reprojection_ssim_mean,masked_reprojection_ssim_median,masked_reprojection_psnr_db_mean,masked_reprojection_psnr_db_median,edge_f1_vs_raw_mean,edge_f1_vs_raw_median,edge_precision_vs_raw_mean,edge_precision_vs_raw_median,edge_recall_vs_raw_mean,edge_recall_vs_raw_median,gradient_direction_agreement_mean,gradient_direction_agreement_median,high_res_laplacian_variance_ratio_mean,high_res_laplacian_variance_ratio_median,exploratory_feature_preservation_index_mean,exploratory_feature_preservation_index_median
+RAW_RGB,1014,507,1.0,1.0,99.0,99.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+GRAY,1014,507,1.0,1.0,99.0,99.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.98167,0.984021,1.0,1.0
+CLAHE_GRAY,1014,507,0.905012,0.906616,20.649891,20.44391,0.976739,0.980123,0.963828,0.970504,0.99027,0.990571,0.999479,0.999529,2.046185,2.02227,0.952596,0.955019
+BICUBIC_RGB_X4,1014,507,0.99269,0.9932,35.579498,35.46313,0.986909,0.987943,0.99183,0.992432,0.982057,0.983589,0.999732,0.999741,1.0,1.0,0.991786,0.992022
+BICUBIC_CLAHE_X4,1014,507,0.920765,0.923913,21.322476,21.18996,0.975443,0.978708,0.965798,0.972105,0.985517,0.985757,0.999263,0.999309,2.046185,2.02227,0.958336,0.961299
+ESRGAN_RGB_X4,1014,507,0.971326,0.972271,28.378632,28.729735,0.969502,0.973187,0.983562,0.98394,0.956134,0.962805,0.998763,0.998797,18.400594,16.266608,0.976084,0.977437
+ESRGAN_CLAHE_X4,1014,507,0.865136,0.871109,18.772871,18.7303,0.969034,0.971807,0.960774,0.965989,0.977601,0.977658,0.998126,0.998183,52.39464,41.480898,0.933293,0.936091

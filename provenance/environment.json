@@ -1,0 +1,69 @@
+{
+  "historical_v18": {
+    "evidence": [
+      "reference_results/evaluation_v1/config.json",
+      "reference_results/evaluation_v2/config.json"
+    ],
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "device": "cuda",
+    "precision": "Source uses FP16 autocast for dense DINOv2, rotated ResNet50 and ConvNeXt with FP32 storage; not every feature path uses autocast.",
+    "python": null,
+    "torch": null,
+    "torchvision": null,
+    "cuda_runtime": null,
+    "cudnn": null,
+    "driver": null,
+    "numpy": null,
+    "pandas": null,
+    "scipy": null,
+    "scikit-learn": null,
+    "scikit-image": null,
+    "opencv-python": null,
+    "Pillow": null,
+    "joblib": null,
+    "matplotlib": null,
+    "note": "No contemporaneous V18 package snapshot or cleanly attributed V18 virtual environment was recovered."
+  },
+  "related_historical_v12_rerun": {
+    "record": "historical_v12_seedfix_environment.json",
+    "note": "The V12 seed-fix record establishes the ResNet50 model-state fingerprint and versions for that run only."
+  },
+  "observed_clean_run": {
+    "python": "3.13.5",
+    "platform": "Windows",
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.0",
+      "scipy": "1.16.0",
+      "scikit-learn": "1.9.1",
+      "scikit-image": "0.26.0",
+      "opencv-python": "4.12.0.88",
+      "Pillow": "13.0.0",
+      "joblib": "1.5.2",
+      "matplotlib": "3.10.3",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1",
+      "threadpoolctl": "3.6.0"
+    },
+    "torch_import_version": "2.7.1+cu118",
+    "torchvision_import_version": "0.22.1+cpu",
+    "cuda_runtime": "11.8",
+    "cudnn": 90100,
+    "driver": "621.01",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "cuda_usable": true,
+    "optional_packages": {
+      "realesrgan": "0.3.0",
+      "basicsr": "1.4.2"
+    }
+  },
+  "tested_installation_notes": {
+    "platform": "Windows x64, CPython 3.13.5",
+    "opencv_numpy_metadata_conflict": "opencv-python 4.12.0.88 declares numpy>=2,<2.3.0 for Python >=3.9; installed numpy was 2.5.4",
+    "torch_wheel": "torch 2.7.1+cu118",
+    "torchvision_wheel": "torchvision 0.22.1+cpu",
+    "historical_dinov2_source_revision": null,
+    "official_same_flavor_packages_tested_for_clean_evaluation": false,
+    "fresh_reinstallation_of_documented_combination_tested": false
+  }
+}

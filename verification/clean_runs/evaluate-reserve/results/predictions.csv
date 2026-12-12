@@ -1,0 +1,389 @@
+profile,specimen_id,true_ruler,predicted_ruler,correct,top3_correct,top3_rulers,top1_normalized_decision_score
+V12_LOCKED,G0001_26ed10409207,Budhagupta,Budhagupta,1,1,Budhagupta | Narasimhagupta I | Later Gupta and Hunic King,1.2782765558387645
+V12_LOCKED,G0005_998857fe93ab,Chandragupta I,Samudragupta,0,1,Samudragupta | Chandragupta II | Chandragupta I,1.751355957452889
+V12_LOCKED,G0011_c5807d704b55,Chandragupta I,Chandragupta I,1,1,Chandragupta I | Chandragupta III | Kumaragupta III,1.5243466152398868
+V12_LOCKED,G0018_0316122bb445,Chandragupta I,Chandragupta II,0,0,Chandragupta II | Kumaragupta I | Kumaragupta II,1.674139761352674
+V12_LOCKED,G0027_74b6b55aad87,Chandragupta I,Chandragupta I,1,1,Chandragupta I | Samudragupta | Chandragupta II,1.8046410708025704
+V12_LOCKED,G0029_2105d532f376,Chandragupta I,Samudragupta,0,1,Samudragupta | Chandragupta II | Chandragupta I,1.6003732447111745
+V12_LOCKED,G0030_c54879e25770,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Samudragupta,1.2254972367521777
+V12_LOCKED,G0031_21511dfdeb1c,Chandragupta II,Kumaragupta I,0,1,Kumaragupta I | Chandragupta II | Skandagupta,1.0128157458116411
+V12_LOCKED,G0033_b0e48e04ddb7,Chandragupta II,Later Gupta and Hunic King,0,0,Later Gupta and Hunic King | Parakramaditya | Samudragupta,1.4238694541464645
+V12_LOCKED,G0036_e2ab0f22e268,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Vishnugupta,1.6725242823898911
+V12_LOCKED,G0038_08c400c9d425,Chandragupta II,Vainyagupta,0,0,Vainyagupta | Jayagupta | Budhagupta,1.8598333897818902
+V12_LOCKED,G0039_749e0379da14,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Vishnugupta | Kumaragupta I,1.7148507231496541
+V12_LOCKED,G0042_39b878dd7874,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Skandagupta,1.8680441085455854
+V12_LOCKED,G0066_a8f313c9841c,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,2.255528609708044
+V12_LOCKED,G0067_13b64b660530,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Kumaragupta I,1.7918111786471067
+V12_LOCKED,G0068_da7cd1c82e59,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Chandragupta I,2.1141730639435132
+V12_LOCKED,G0075_563ea03ce9da,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Samudragupta,2.2048264098529122
+V12_LOCKED,G0077_1a2a6cd93196,Chandragupta II,Samudragupta,0,1,Samudragupta | Chandragupta I | Chandragupta II,1.600543543375681
+V12_LOCKED,G0078_2800cc3bf9ec,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Kumaragupta I,2.199251997519152
+V12_LOCKED,G0080_86436d0ba0b1,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Kumaragupta I,1.6640603418002753
+V12_LOCKED,G0081_7ffcc5a48321,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,1.6656848899197765
+V12_LOCKED,G0083_6a40fe7aa16e,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Narasimhagupta I,2.4710626904675124
+V12_LOCKED,G0085_29044afdf0c7,Chandragupta II,Chandragupta III,0,1,Chandragupta III | Kumaragupta I | Chandragupta II,1.3005165471630789
+V12_LOCKED,G0093_926ebd61c2ec,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta I | Kumaragupta I,1.723041528143543
+V12_LOCKED,G0094_33bd025d8f5f,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Chandragupta III,2.0140468205396536
+V12_LOCKED,G0095_d404a44fe1e9,Chandragupta II,Jayagupta,0,0,Jayagupta | Ghatotkachagupta | Kumaragupta III,1.2280025585020133
+V12_LOCKED,G0100_264668cb4d92,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Chandragupta III,2.100629868410774
+V12_LOCKED,G0105_67c51ac1baf4,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,1.6301867334655005
+V12_LOCKED,G0111_06b906a54d25,Chandragupta II,Vainyagupta,0,1,Vainyagupta | Chandragupta II | Skandagupta,0.9708110413744996
+V12_LOCKED,G0114_dad7a16a6f97,Chandragupta II,Chandragupta I,0,1,Chandragupta I | Kumaragupta III | Chandragupta II,0.8487986740240111
+V12_LOCKED,G0116_f1459c798526,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Later Gupta and Hunic King,2.0370583598533045
+V12_LOCKED,G0117_d9c4e9f72890,Chandragupta II,Chandragupta I,0,1,Chandragupta I | Chandragupta II | Narasimhagupta I,1.0489375611412661
+V12_LOCKED,G0126_eb55678f7b11,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Kumaragupta II,1.0900842307623901
+V12_LOCKED,G0128_1d862b3dc62a,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Samudragupta,2.263463995672169
+V12_LOCKED,G0138_5ccb5fe7d45a,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Vishnugupta,1.5066688632774177
+V12_LOCKED,G0143_6710c91a332e,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Samudragupta,2.088808010847793
+V12_LOCKED,G0154_35e9cb10490c,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Samudragupta,1.6878638572651061
+V12_LOCKED,G0161_a92c0c291776,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,2.4154008724785734
+V12_LOCKED,G0164_0fcef32d793e,Chandragupta II,Vishnugupta,0,0,Vishnugupta | Skandagupta | Chandragupta III,1.8575824782505952
+V12_LOCKED,G0178_742a0bacf2ae,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Samudragupta,2.734368808597087
+V12_LOCKED,G0180_5392be7574d3,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Narasimhagupta I,2.153022520194999
+V12_LOCKED,G0193_7dade79199df,Chandragupta II,Kumaragupta I,0,1,Kumaragupta I | Skandagupta | Chandragupta II,1.3290103911550326
+V12_LOCKED,G0202_d7d6cc372bf7,Chandragupta II,Chandragupta I,0,1,Chandragupta I | Chandragupta II | Samudragupta,1.6385653189729947
+V12_LOCKED,G0204_cd680b6b96d4,Chandragupta II,Vishnugupta,0,0,Vishnugupta | Kumaragupta I | Samudragupta,2.0770122389387478
+V12_LOCKED,G0208_0e3b2bf01593,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Samudragupta,1.743726844290082
+V12_LOCKED,G0213_7298df505997,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Narasimhagupta I,1.8137899836275257
+V12_LOCKED,G0227_6cf7708652ad,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Samudragupta,1.4495154836831223
+V12_LOCKED,G0229_864f260142c4,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Later Gupta and Hunic King,1.618151461311048
+V12_LOCKED,G0235_2f8b35bfd8e5,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Kumaragupta II,2.0517622146035213
+V12_LOCKED,G0255_1a3f42845d3d,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Jayagupta | Vishnugupta,1.649925224397463
+V12_LOCKED,G0259_dbd8b73cbae6,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta I | Kumaragupta I,1.1610061637762037
+V12_LOCKED,G0262_c647bbc7adcf,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Skandagupta,1.809602829715481
+V12_LOCKED,G0264_9e01a9ab38f8,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,2.227417050538853
+V12_LOCKED,G0274_026fc85a562c,Chandragupta III,Chandragupta III,1,1,Chandragupta III | Skandagupta | Narasimhagupta I,1.3079618572927054
+V12_LOCKED,G0279_f37308b33c67,Chandragupta III,Chandragupta III,1,1,Chandragupta III | Vishnugupta | Kumaragupta I,1.5949322502168086
+V12_LOCKED,G0283_4e046c5c3807,Chandragupta III,Chandragupta III,1,1,Chandragupta III | Kumaragupta I | Chandragupta II,1.2253610318204515
+V12_LOCKED,G0286_00738c6820ac,Jayagupta,Vishnugupta,0,1,Vishnugupta | Jayagupta | Chandragupta II,1.7670992959023883
+V12_LOCKED,G0296_8161df478f98,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Vishnugupta,1.3865572775307986
+V12_LOCKED,G0299_e62e375f4d2f,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Later Gupta and Hunic King | Ghatotkachagupta,1.4138433540974893
+V12_LOCKED,G0300_2db39b79c77b,Kumaragupta I,Narasimhagupta II,0,1,Narasimhagupta II | Kumaragupta I | Skandagupta,1.4409849615413615
+V12_LOCKED,G0307_782818221626,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Skandagupta,1.4619983190426102
+V12_LOCKED,G0317_804417c5ee78,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta I | Samudragupta,2.014085272684313
+V12_LOCKED,G0318_aa47d69583ce,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Skandagupta | Kumaragupta I,1.298301158421873
+V12_LOCKED,G0320_7f712f29836f,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Skandagupta,1.7051915991640862
+V12_LOCKED,G0326_26c0e2e8be16,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Skandagupta,2.297750822718235
+V12_LOCKED,G0327_b72aaccff743,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Chandragupta I,1.7619653474872892
+V12_LOCKED,G0328_a458dfef54c6,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Skandagupta,1.6199066669990079
+V12_LOCKED,G0337_46cfe0977114,Kumaragupta I,Kumaragupta III,0,1,Kumaragupta III | Vishnugupta | Kumaragupta I,1.6218225927919194
+V12_LOCKED,G0350_3a90a07b1ede,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Skandagupta,1.9240472261216464
+V12_LOCKED,G0355_080792fa0c7f,Kumaragupta II,Vishnugupta,0,0,Vishnugupta | Skandagupta | Samacharadeva,1.2341059121249287
+V12_LOCKED,G0368_9458116b12f7,Kumaragupta III,Kumaragupta III,1,1,Kumaragupta III | Narasimhagupta II | Jayagupta,1.884696745402323
+V12_LOCKED,G0373_16edf9e02dd0,Later Gupta and Hunic King,Later Gupta and Hunic King,1,1,Later Gupta and Hunic King | Kumaragupta I | Narasimhagupta I,1.5620622686051893
+V12_LOCKED,G0383_2130081d7b50,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Chandragupta II | Skandagupta,1.8153266072063072
+V12_LOCKED,G0387_333dbb1061f5,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Skandagupta | Chandragupta II,1.5496492652064302
+V12_LOCKED,G0389_82b0e9d19b31,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Kumaragupta II | Chandragupta II,1.5449999506383434
+V12_LOCKED,G0393_0b07bc4adada,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Chandragupta II | Chandragupta III,1.8563067407515095
+V12_LOCKED,G0397_9abe1f8d427f,Narasimhagupta II,Narasimhagupta I,0,0,Narasimhagupta I | Skandagupta | Kumaragupta I,1.6741743598260566
+V12_LOCKED,G0409_2deaa1a416e0,Samudragupta,Samudragupta,1,1,Samudragupta | Samacharadeva | Narasimhagupta I,2.3156845190296744
+V12_LOCKED,G0424_d22d4cd35a24,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Jayagupta,2.2565356223681254
+V12_LOCKED,G0426_d2b141141bf2,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta II | Narasimhagupta I,2.4892826481651094
+V12_LOCKED,G0428_fcf351b00eef,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta II | Chandragupta I,2.1503500901943293
+V12_LOCKED,G0432_390bed7c55ee,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Chandragupta II,2.543386321331651
+V12_LOCKED,G0433_91f78ba6e38b,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Kumaragupta II,1.9356248281944106
+V12_LOCKED,G0434_b8a3b5b910cd,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Vainyagupta,2.5493701883960433
+V12_LOCKED,G0440_0a83731f7884,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta II | Skandagupta,2.514995544923207
+V12_LOCKED,G0449_b04baf595a7a,Skandagupta,Chandragupta II,0,1,Chandragupta II | Skandagupta | Kumaragupta I,1.669218005304867
+V12_LOCKED,G0453_11e3a352fb57,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Narasimhagupta I,1.6415074064345845
+V12_LOCKED,G0454_fb12b5084553,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Kumaragupta I,1.8047897149924872
+V12_LOCKED,G0455_47cdbb1b64e6,Skandagupta,Chandragupta II,0,1,Chandragupta II | Skandagupta | Kumaragupta I,1.7997145097855805
+V12_LOCKED,G0464_f5e633753932,Skandagupta,Skandagupta,1,1,Skandagupta | Kumaragupta I | Chandragupta II,1.9424661975384079
+V12_LOCKED,G0466_ae61548fb75f,Skandagupta,Chandragupta II,0,1,Chandragupta II | Skandagupta | Chandragupta III,1.886781328028322
+V12_LOCKED,G0468_7fe08cd79c43,Skandagupta,Chandragupta II,0,1,Chandragupta II | Skandagupta | Kumaragupta II,1.9405246978009312
+V12_LOCKED,G0472_e131e1d74cbb,Skandagupta,Chandragupta II,0,1,Chandragupta II | Vishnugupta | Skandagupta,1.1867165831418
+V12_LOCKED,G0487_79d2ea62d389,Skandagupta,Later Gupta and Hunic King,0,1,Later Gupta and Hunic King | Skandagupta | Kumaragupta II,1.7627060454704593
+V12_LOCKED,G0496_0096ea7f8278,Vishnugupta,Vishnugupta,1,1,Vishnugupta | Chandragupta II | Narasimhagupta I,2.5432595815382264
+V12_LOCKED,G0498_2149cd1dae89,Vishnugupta,Vishnugupta,1,1,Vishnugupta | Jayagupta | Budhagupta,2.0318609934686704
+V12_LOCKED,G0501_89db5c499815,Vishnugupta,Vishnugupta,1,1,Vishnugupta | Chandragupta II | Ghatotkachagupta,2.04143823603426
+V16_DINO_FIXED_50,G0001_26ed10409207,Budhagupta,Budhagupta,1,1,Budhagupta | Narasimhagupta I | Skandagupta,1.3883031675265656
+V16_DINO_FIXED_50,G0005_998857fe93ab,Chandragupta I,Samudragupta,0,0,Samudragupta | Chandragupta II | Later Gupta and Hunic King,1.5858661781363543
+V16_DINO_FIXED_50,G0011_c5807d704b55,Chandragupta I,Chandragupta I,1,1,Chandragupta I | Samudragupta | Kumaragupta I,1.5578096466333522
+V16_DINO_FIXED_50,G0018_0316122bb445,Chandragupta I,Kumaragupta I,0,1,Kumaragupta I | Chandragupta II | Chandragupta I,1.4939991085583917
+V16_DINO_FIXED_50,G0027_74b6b55aad87,Chandragupta I,Chandragupta I,1,1,Chandragupta I | Samudragupta | Chandragupta II,2.0474973202779068
+V16_DINO_FIXED_50,G0029_2105d532f376,Chandragupta I,Samudragupta,0,1,Samudragupta | Chandragupta I | Chandragupta II,1.615840783259599
+V16_DINO_FIXED_50,G0030_c54879e25770,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Samudragupta,1.4597492135507175
+V16_DINO_FIXED_50,G0031_21511dfdeb1c,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,1.626118659221754
+V16_DINO_FIXED_50,G0033_b0e48e04ddb7,Chandragupta II,Later Gupta and Hunic King,0,0,Later Gupta and Hunic King | Samudragupta | Parakramaditya,1.5226030769156909
+V16_DINO_FIXED_50,G0036_e2ab0f22e268,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Narasimhagupta I,1.313943478213768
+V16_DINO_FIXED_50,G0038_08c400c9d425,Chandragupta II,Budhagupta,0,0,Budhagupta | Jayagupta | Vainyagupta,1.6358999600180915
+V16_DINO_FIXED_50,G0039_749e0379da14,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Vishnugupta | Chandragupta III,1.5435463935685858
+V16_DINO_FIXED_50,G0042_39b878dd7874,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Samudragupta,2.0183753850052746
+V16_DINO_FIXED_50,G0066_a8f313c9841c,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Kumaragupta I,2.395079933278796
+V16_DINO_FIXED_50,G0067_13b64b660530,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Narasimhagupta I,2.2638535486348164
+V16_DINO_FIXED_50,G0068_da7cd1c82e59,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Chandragupta III,2.2911232512787563
+V16_DINO_FIXED_50,G0075_563ea03ce9da,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Samudragupta,2.320073020337734
+V16_DINO_FIXED_50,G0077_1a2a6cd93196,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta I | Samudragupta,1.5710878802607056
+V16_DINO_FIXED_50,G0078_2800cc3bf9ec,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Kumaragupta I,2.142833877144182
+V16_DINO_FIXED_50,G0080_86436d0ba0b1,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Samudragupta,2.1560829826640653
+V16_DINO_FIXED_50,G0081_7ffcc5a48321,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,2.3310286535186093
+V16_DINO_FIXED_50,G0083_6a40fe7aa16e,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Skandagupta,2.4095781453759297
+V16_DINO_FIXED_50,G0085_29044afdf0c7,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Narasimhagupta II,1.2218537771706615
+V16_DINO_FIXED_50,G0093_926ebd61c2ec,Chandragupta II,Chandragupta I,0,1,Chandragupta I | Kumaragupta III | Chandragupta II,1.47101687245819
+V16_DINO_FIXED_50,G0094_33bd025d8f5f,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Narasimhagupta I,2.4031838231963913
+V16_DINO_FIXED_50,G0095_d404a44fe1e9,Chandragupta II,Jayagupta,0,0,Jayagupta | Kumaragupta III | Ghatotkachagupta,1.541116736310801
+V16_DINO_FIXED_50,G0100_264668cb4d92,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta III,2.176137279964384
+V16_DINO_FIXED_50,G0105_67c51ac1baf4,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Samudragupta,1.7872198999085138
+V16_DINO_FIXED_50,G0111_06b906a54d25,Chandragupta II,Vainyagupta,0,1,Vainyagupta | Chandragupta II | Later Gupta and Hunic King,1.1510481882989023
+V16_DINO_FIXED_50,G0114_dad7a16a6f97,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta II | Kumaragupta I,1.2863037026028683
+V16_DINO_FIXED_50,G0116_f1459c798526,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Vishnugupta,2.14514910699776
+V16_DINO_FIXED_50,G0117_d9c4e9f72890,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta I | Kumaragupta I,1.4832226962751331
+V16_DINO_FIXED_50,G0126_eb55678f7b11,Chandragupta II,Kumaragupta III,0,1,Kumaragupta III | Kumaragupta I | Chandragupta II,1.1296193506030794
+V16_DINO_FIXED_50,G0128_1d862b3dc62a,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Chandragupta III,2.5772463100051297
+V16_DINO_FIXED_50,G0138_5ccb5fe7d45a,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Samacharadeva,1.6512950505470958
+V16_DINO_FIXED_50,G0143_6710c91a332e,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Narasimhagupta I,1.9230569001159032
+V16_DINO_FIXED_50,G0154_35e9cb10490c,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta III,1.9244044574623456
+V16_DINO_FIXED_50,G0161_a92c0c291776,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta III,2.361787391754887
+V16_DINO_FIXED_50,G0164_0fcef32d793e,Chandragupta II,Vishnugupta,0,1,Vishnugupta | Chandragupta II | Chandragupta III,1.018956242524567
+V16_DINO_FIXED_50,G0178_742a0bacf2ae,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,3.019986070517632
+V16_DINO_FIXED_50,G0180_5392be7574d3,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Skandagupta,2.3545748897785064
+V16_DINO_FIXED_50,G0193_7dade79199df,Chandragupta II,Kumaragupta I,0,1,Kumaragupta I | Chandragupta II | Vishnugupta,1.6222052423308755
+V16_DINO_FIXED_50,G0202_d7d6cc372bf7,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta I | Samudragupta,1.7036151383872462
+V16_DINO_FIXED_50,G0204_cd680b6b96d4,Chandragupta II,Vishnugupta,0,1,Vishnugupta | Chandragupta II | Kumaragupta I,1.9801654823651327
+V16_DINO_FIXED_50,G0208_0e3b2bf01593,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Chandragupta III,1.6977410230437644
+V16_DINO_FIXED_50,G0213_7298df505997,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Narasimhagupta I,2.2271009990728134
+V16_DINO_FIXED_50,G0227_6cf7708652ad,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Narasimhagupta I,1.7529901765103626
+V16_DINO_FIXED_50,G0229_864f260142c4,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Vishnugupta,1.9233360960850256
+V16_DINO_FIXED_50,G0235_2f8b35bfd8e5,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Ghatotkachagupta,2.1036774927198802
+V16_DINO_FIXED_50,G0255_1a3f42845d3d,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Jayagupta | Kumaragupta I,1.8011416830285967
+V16_DINO_FIXED_50,G0259_dbd8b73cbae6,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Kumaragupta I,1.514168112100668
+V16_DINO_FIXED_50,G0262_c647bbc7adcf,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Skandagupta,2.3158852601462554
+V16_DINO_FIXED_50,G0264_9e01a9ab38f8,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Kumaragupta I,2.274102654322707
+V16_DINO_FIXED_50,G0274_026fc85a562c,Chandragupta III,Skandagupta,0,1,Skandagupta | Chandragupta III | Narasimhagupta I,1.2927682616713825
+V16_DINO_FIXED_50,G0279_f37308b33c67,Chandragupta III,Chandragupta III,1,1,Chandragupta III | Narasimhagupta II | Kumaragupta I,1.98152713357064
+V16_DINO_FIXED_50,G0283_4e046c5c3807,Chandragupta III,Chandragupta II,0,1,Chandragupta II | Chandragupta III | Kumaragupta I,1.3696976929577769
+V16_DINO_FIXED_50,G0286_00738c6820ac,Jayagupta,Vishnugupta,0,0,Vishnugupta | Vainyagupta | Chandragupta II,1.1999062798505973
+V16_DINO_FIXED_50,G0296_8161df478f98,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Samacharadeva | Chandragupta II,1.3575780048047714
+V16_DINO_FIXED_50,G0299_e62e375f4d2f,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Later Gupta and Hunic King | Chandragupta II,1.4901768612334725
+V16_DINO_FIXED_50,G0300_2db39b79c77b,Kumaragupta I,Skandagupta,0,1,Skandagupta | Kumaragupta I | Chandragupta II,1.2742755481924575
+V16_DINO_FIXED_50,G0307_782818221626,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Skandagupta,1.5298403408787833
+V16_DINO_FIXED_50,G0317_804417c5ee78,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Samudragupta | Chandragupta III,1.6174418704718114
+V16_DINO_FIXED_50,G0318_aa47d69583ce,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Jayagupta | Kumaragupta I,1.4137553729673593
+V16_DINO_FIXED_50,G0320_7f712f29836f,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Chandragupta I,1.699744206026475
+V16_DINO_FIXED_50,G0326_26c0e2e8be16,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Skandagupta,2.496025625025082
+V16_DINO_FIXED_50,G0327_b72aaccff743,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Kumaragupta II,1.6391630966891857
+V16_DINO_FIXED_50,G0328_a458dfef54c6,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Narasimhagupta II,1.5837244694148658
+V16_DINO_FIXED_50,G0337_46cfe0977114,Kumaragupta I,Vishnugupta,0,0,Vishnugupta | Kumaragupta III | Ghatotkachagupta,1.7004347048777455
+V16_DINO_FIXED_50,G0350_3a90a07b1ede,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Skandagupta,2.207511657324587
+V16_DINO_FIXED_50,G0355_080792fa0c7f,Kumaragupta II,Vishnugupta,0,0,Vishnugupta | Skandagupta | Budhagupta,1.239024096553819
+V16_DINO_FIXED_50,G0368_9458116b12f7,Kumaragupta III,Narasimhagupta II,0,1,Narasimhagupta II | Kumaragupta III | Vainyagupta,1.7337505367562802
+V16_DINO_FIXED_50,G0373_16edf9e02dd0,Later Gupta and Hunic King,Later Gupta and Hunic King,1,1,Later Gupta and Hunic King | Chandragupta III | Skandagupta,1.6911697930505079
+V16_DINO_FIXED_50,G0383_2130081d7b50,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Chandragupta II | Budhagupta,2.379503905700049
+V16_DINO_FIXED_50,G0387_333dbb1061f5,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Chandragupta II | Skandagupta,1.6967732569418903
+V16_DINO_FIXED_50,G0389_82b0e9d19b31,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Chandragupta II | Vishnugupta,1.4086852945221509
+V16_DINO_FIXED_50,G0393_0b07bc4adada,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Chandragupta II | Samacharadeva,2.0104142025714693
+V16_DINO_FIXED_50,G0397_9abe1f8d427f,Narasimhagupta II,Narasimhagupta I,0,0,Narasimhagupta I | Chandragupta II | Kumaragupta I,1.8721126562548736
+V16_DINO_FIXED_50,G0409_2deaa1a416e0,Samudragupta,Samudragupta,1,1,Samudragupta | Samacharadeva | Chandragupta II,2.8352233501645556
+V16_DINO_FIXED_50,G0424_d22d4cd35a24,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Jayagupta,2.6949331538328614
+V16_DINO_FIXED_50,G0426_d2b141141bf2,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta II | Chandragupta I,2.9221789325843197
+V16_DINO_FIXED_50,G0428_fcf351b00eef,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta II | Chandragupta I,2.694180715650975
+V16_DINO_FIXED_50,G0432_390bed7c55ee,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Jayagupta,2.6985664158658382
+V16_DINO_FIXED_50,G0433_91f78ba6e38b,Samudragupta,Samudragupta,1,1,Samudragupta | Kumaragupta II | Chandragupta I,2.5665908117709746
+V16_DINO_FIXED_50,G0434_b8a3b5b910cd,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Parakramaditya,2.565436036612015
+V16_DINO_FIXED_50,G0440_0a83731f7884,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta II | Chandragupta I,2.3888641638513786
+V16_DINO_FIXED_50,G0449_b04baf595a7a,Skandagupta,Chandragupta II,0,1,Chandragupta II | Skandagupta | Kumaragupta III,1.7344278261862265
+V16_DINO_FIXED_50,G0453_11e3a352fb57,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Budhagupta,1.9870694441943917
+V16_DINO_FIXED_50,G0454_fb12b5084553,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Kumaragupta III,2.090343472653051
+V16_DINO_FIXED_50,G0455_47cdbb1b64e6,Skandagupta,Chandragupta II,0,1,Chandragupta II | Chandragupta III | Skandagupta,1.7920434570671242
+V16_DINO_FIXED_50,G0464_f5e633753932,Skandagupta,Skandagupta,1,1,Skandagupta | Kumaragupta III | Vishnugupta,2.0588396107686524
+V16_DINO_FIXED_50,G0466_ae61548fb75f,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Budhagupta,1.8197244632408238
+V16_DINO_FIXED_50,G0468_7fe08cd79c43,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Later Gupta and Hunic King,1.743905784930248
+V16_DINO_FIXED_50,G0472_e131e1d74cbb,Skandagupta,Chandragupta II,0,1,Chandragupta II | Skandagupta | Kumaragupta II,1.4777094188176831
+V16_DINO_FIXED_50,G0487_79d2ea62d389,Skandagupta,Later Gupta and Hunic King,0,1,Later Gupta and Hunic King | Skandagupta | Samacharadeva,1.5903924321535756
+V16_DINO_FIXED_50,G0496_0096ea7f8278,Vishnugupta,Vishnugupta,1,1,Vishnugupta | Narasimhagupta I | Chandragupta II,2.7906747353962142
+V16_DINO_FIXED_50,G0498_2149cd1dae89,Vishnugupta,Vishnugupta,1,1,Vishnugupta | Jayagupta | Kumaragupta III,2.4561201411847366
+V16_DINO_FIXED_50,G0501_89db5c499815,Vishnugupta,Vishnugupta,1,1,Vishnugupta | Chandragupta II | Ghatotkachagupta,1.8644652481264945
+V18_H_TRI_DINO_SBL_50,G0001_26ed10409207,Budhagupta,Budhagupta,1,1,Budhagupta | Narasimhagupta I | Kumaragupta II,1.899068286581741
+V18_H_TRI_DINO_SBL_50,G0005_998857fe93ab,Chandragupta I,Samudragupta,0,0,Samudragupta | Chandragupta II | Parakramaditya,1.4069668649079123
+V18_H_TRI_DINO_SBL_50,G0011_c5807d704b55,Chandragupta I,Chandragupta I,1,1,Chandragupta I | Kumaragupta III | Samudragupta,2.0626680451620443
+V18_H_TRI_DINO_SBL_50,G0018_0316122bb445,Chandragupta I,Kumaragupta I,0,1,Kumaragupta I | Chandragupta II | Chandragupta I,1.5504424845747498
+V18_H_TRI_DINO_SBL_50,G0027_74b6b55aad87,Chandragupta I,Chandragupta I,1,1,Chandragupta I | Samudragupta | Chandragupta II,2.203813917579545
+V18_H_TRI_DINO_SBL_50,G0029_2105d532f376,Chandragupta I,Samudragupta,0,1,Samudragupta | Chandragupta I | Chandragupta II,1.818081740488922
+V18_H_TRI_DINO_SBL_50,G0030_c54879e25770,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Samudragupta,1.4365795607917542
+V18_H_TRI_DINO_SBL_50,G0031_21511dfdeb1c,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,1.4006537299397408
+V18_H_TRI_DINO_SBL_50,G0033_b0e48e04ddb7,Chandragupta II,Parakramaditya,0,1,Parakramaditya | Chandragupta II | Samudragupta,1.2698981801033469
+V18_H_TRI_DINO_SBL_50,G0036_e2ab0f22e268,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Skandagupta,1.7601379778283912
+V18_H_TRI_DINO_SBL_50,G0038_08c400c9d425,Chandragupta II,Jayagupta,0,0,Jayagupta | Vainyagupta | Budhagupta,1.3629652059478388
+V18_H_TRI_DINO_SBL_50,G0039_749e0379da14,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Vishnugupta | Kumaragupta I,2.018941142475961
+V18_H_TRI_DINO_SBL_50,G0042_39b878dd7874,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Skandagupta,2.141218542670941
+V18_H_TRI_DINO_SBL_50,G0066_a8f313c9841c,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,2.5672649418456936
+V18_H_TRI_DINO_SBL_50,G0067_13b64b660530,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Kumaragupta I,2.2600449987435742
+V18_H_TRI_DINO_SBL_50,G0068_da7cd1c82e59,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Chandragupta I,2.502283154222022
+V18_H_TRI_DINO_SBL_50,G0075_563ea03ce9da,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Samudragupta,2.0502385286057003
+V18_H_TRI_DINO_SBL_50,G0077_1a2a6cd93196,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta I | Samudragupta,1.5797289906665735
+V18_H_TRI_DINO_SBL_50,G0078_2800cc3bf9ec,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta III,2.177716592677202
+V18_H_TRI_DINO_SBL_50,G0080_86436d0ba0b1,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta I,1.9465485304548875
+V18_H_TRI_DINO_SBL_50,G0081_7ffcc5a48321,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Parakramaditya,2.067007448140919
+V18_H_TRI_DINO_SBL_50,G0083_6a40fe7aa16e,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Narasimhagupta I,2.559039852871177
+V18_H_TRI_DINO_SBL_50,G0085_29044afdf0c7,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta III,1.4660934358299333
+V18_H_TRI_DINO_SBL_50,G0093_926ebd61c2ec,Chandragupta II,Ghatotkachagupta,0,1,Ghatotkachagupta | Chandragupta II | Chandragupta I,1.4025097378401663
+V18_H_TRI_DINO_SBL_50,G0094_33bd025d8f5f,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Chandragupta III,2.396544457315817
+V18_H_TRI_DINO_SBL_50,G0095_d404a44fe1e9,Chandragupta II,Kumaragupta III,0,0,Kumaragupta III | Ghatotkachagupta | Jayagupta,1.282833566168672
+V18_H_TRI_DINO_SBL_50,G0100_264668cb4d92,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Kumaragupta I,2.538485180842786
+V18_H_TRI_DINO_SBL_50,G0105_67c51ac1baf4,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Chandragupta III,1.8397935920188115
+V18_H_TRI_DINO_SBL_50,G0111_06b906a54d25,Chandragupta II,Vainyagupta,0,1,Vainyagupta | Chandragupta II | Chandragupta III,1.2169219006405756
+V18_H_TRI_DINO_SBL_50,G0114_dad7a16a6f97,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Narasimhagupta II,1.0955367576690203
+V18_H_TRI_DINO_SBL_50,G0116_f1459c798526,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Narasimhagupta I,2.5214566574421102
+V18_H_TRI_DINO_SBL_50,G0117_d9c4e9f72890,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta I | Kumaragupta I,1.7792145212626733
+V18_H_TRI_DINO_SBL_50,G0126_eb55678f7b11,Chandragupta II,Kumaragupta I,0,1,Kumaragupta I | Chandragupta III | Chandragupta II,1.1847919118013324
+V18_H_TRI_DINO_SBL_50,G0128_1d862b3dc62a,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Chandragupta III,2.5697115842205873
+V18_H_TRI_DINO_SBL_50,G0138_5ccb5fe7d45a,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Samacharadeva,1.534056052039733
+V18_H_TRI_DINO_SBL_50,G0143_6710c91a332e,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Narasimhagupta I,1.6153306941641816
+V18_H_TRI_DINO_SBL_50,G0154_35e9cb10490c,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta I,2.079801027822766
+V18_H_TRI_DINO_SBL_50,G0161_a92c0c291776,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta III,2.475746447979224
+V18_H_TRI_DINO_SBL_50,G0164_0fcef32d793e,Chandragupta II,Samacharadeva,0,0,Samacharadeva | Vishnugupta | Later Gupta and Hunic King,0.9005981339362553
+V18_H_TRI_DINO_SBL_50,G0178_742a0bacf2ae,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,2.842221502601495
+V18_H_TRI_DINO_SBL_50,G0180_5392be7574d3,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Kumaragupta I,2.214272806091743
+V18_H_TRI_DINO_SBL_50,G0193_7dade79199df,Chandragupta II,Kumaragupta I,0,1,Kumaragupta I | Chandragupta II | Vishnugupta,1.4526620539883055
+V18_H_TRI_DINO_SBL_50,G0202_d7d6cc372bf7,Chandragupta II,Chandragupta I,0,1,Chandragupta I | Chandragupta II | Samudragupta,1.5787413675184139
+V18_H_TRI_DINO_SBL_50,G0204_cd680b6b96d4,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Vishnugupta,1.644446258016207
+V18_H_TRI_DINO_SBL_50,G0208_0e3b2bf01593,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Chandragupta III,2.048484498774656
+V18_H_TRI_DINO_SBL_50,G0213_7298df505997,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Chandragupta III,2.0303122201926196
+V18_H_TRI_DINO_SBL_50,G0227_6cf7708652ad,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,2.003855665228766
+V18_H_TRI_DINO_SBL_50,G0229_864f260142c4,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Kumaragupta I,1.94980214068137
+V18_H_TRI_DINO_SBL_50,G0235_2f8b35bfd8e5,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Ghatotkachagupta | Chandragupta III,1.7397696863631171
+V18_H_TRI_DINO_SBL_50,G0255_1a3f42845d3d,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Jayagupta | Kumaragupta I,1.6329209965429174
+V18_H_TRI_DINO_SBL_50,G0259_dbd8b73cbae6,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta I | Chandragupta III,1.3033959092138678
+V18_H_TRI_DINO_SBL_50,G0262_c647bbc7adcf,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Kumaragupta I,2.3264804886492225
+V18_H_TRI_DINO_SBL_50,G0264_9e01a9ab38f8,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Narasimhagupta I,2.532281604648883
+V18_H_TRI_DINO_SBL_50,G0274_026fc85a562c,Chandragupta III,Chandragupta III,1,1,Chandragupta III | Skandagupta | Kumaragupta III,1.515874069530597
+V18_H_TRI_DINO_SBL_50,G0279_f37308b33c67,Chandragupta III,Chandragupta III,1,1,Chandragupta III | Narasimhagupta II | Chandragupta II,2.029110531317095
+V18_H_TRI_DINO_SBL_50,G0283_4e046c5c3807,Chandragupta III,Chandragupta III,1,1,Chandragupta III | Chandragupta II | Kumaragupta I,1.7667806035962952
+V18_H_TRI_DINO_SBL_50,G0286_00738c6820ac,Jayagupta,Vishnugupta,0,1,Vishnugupta | Jayagupta | Chandragupta III,1.597193815347965
+V18_H_TRI_DINO_SBL_50,G0296_8161df478f98,Kumaragupta I,Samacharadeva,0,1,Samacharadeva | Kumaragupta I | Chandragupta II,1.4704784947334835
+V18_H_TRI_DINO_SBL_50,G0299_e62e375f4d2f,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Later Gupta and Hunic King,1.6267415226174466
+V18_H_TRI_DINO_SBL_50,G0300_2db39b79c77b,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Skandagupta | Narasimhagupta II,1.4663572349780778
+V18_H_TRI_DINO_SBL_50,G0307_782818221626,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Skandagupta,1.4598559718888542
+V18_H_TRI_DINO_SBL_50,G0317_804417c5ee78,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Samudragupta | Chandragupta II,1.7165449336408298
+V18_H_TRI_DINO_SBL_50,G0318_aa47d69583ce,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Jayagupta,1.5980695908789884
+V18_H_TRI_DINO_SBL_50,G0320_7f712f29836f,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Ghatotkachagupta,1.548995279573357
+V18_H_TRI_DINO_SBL_50,G0326_26c0e2e8be16,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Skandagupta,2.1599709864613086
+V18_H_TRI_DINO_SBL_50,G0327_b72aaccff743,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Narasimhagupta I,1.7950866444930358
+V18_H_TRI_DINO_SBL_50,G0328_a458dfef54c6,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Kumaragupta III,1.4849716720550477
+V18_H_TRI_DINO_SBL_50,G0337_46cfe0977114,Kumaragupta I,Vishnugupta,0,0,Vishnugupta | Kumaragupta III | Ghatotkachagupta,1.5597850697575555
+V18_H_TRI_DINO_SBL_50,G0350_3a90a07b1ede,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Narasimhagupta I,1.9472504394270327
+V18_H_TRI_DINO_SBL_50,G0355_080792fa0c7f,Kumaragupta II,Samacharadeva,0,1,Samacharadeva | Kumaragupta II | Skandagupta,1.3692395991823199
+V18_H_TRI_DINO_SBL_50,G0368_9458116b12f7,Kumaragupta III,Kumaragupta III,1,1,Kumaragupta III | Narasimhagupta II | Vainyagupta,1.6308221209916876
+V18_H_TRI_DINO_SBL_50,G0373_16edf9e02dd0,Later Gupta and Hunic King,Later Gupta and Hunic King,1,1,Later Gupta and Hunic King | Parakramaditya | Budhagupta,1.895716674830758
+V18_H_TRI_DINO_SBL_50,G0383_2130081d7b50,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Chandragupta II | Skandagupta,2.4165015828199254
+V18_H_TRI_DINO_SBL_50,G0387_333dbb1061f5,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Skandagupta | Chandragupta II,2.2665495890896636
+V18_H_TRI_DINO_SBL_50,G0389_82b0e9d19b31,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Kumaragupta II | Chandragupta II,1.9114536932288766
+V18_H_TRI_DINO_SBL_50,G0393_0b07bc4adada,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Chandragupta II | Samacharadeva,1.8318317819504033
+V18_H_TRI_DINO_SBL_50,G0397_9abe1f8d427f,Narasimhagupta II,Narasimhagupta I,0,1,Narasimhagupta I | Narasimhagupta II | Skandagupta,1.7162893700419053
+V18_H_TRI_DINO_SBL_50,G0409_2deaa1a416e0,Samudragupta,Samudragupta,1,1,Samudragupta | Samacharadeva | Chandragupta I,2.8700116853961646
+V18_H_TRI_DINO_SBL_50,G0424_d22d4cd35a24,Samudragupta,Samudragupta,1,1,Samudragupta | Jayagupta | Chandragupta I,2.9889756963696876
+V18_H_TRI_DINO_SBL_50,G0426_d2b141141bf2,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta II | Chandragupta I,3.056730122271472
+V18_H_TRI_DINO_SBL_50,G0428_fcf351b00eef,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta II | Chandragupta I,2.8020898469376867
+V18_H_TRI_DINO_SBL_50,G0432_390bed7c55ee,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Kumaragupta I,2.990152305877297
+V18_H_TRI_DINO_SBL_50,G0433_91f78ba6e38b,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Kumaragupta II,2.657954999944388
+V18_H_TRI_DINO_SBL_50,G0434_b8a3b5b910cd,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Jayagupta,2.7608695544563364
+V18_H_TRI_DINO_SBL_50,G0440_0a83731f7884,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta II | Chandragupta I,2.886725325662247
+V18_H_TRI_DINO_SBL_50,G0449_b04baf595a7a,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Kumaragupta I,1.9422198553017567
+V18_H_TRI_DINO_SBL_50,G0453_11e3a352fb57,Skandagupta,Skandagupta,1,1,Skandagupta | Narasimhagupta I | Chandragupta II,2.1426918181680468
+V18_H_TRI_DINO_SBL_50,G0454_fb12b5084553,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Kumaragupta III,2.3547124614390627
+V18_H_TRI_DINO_SBL_50,G0455_47cdbb1b64e6,Skandagupta,Chandragupta II,0,1,Chandragupta II | Chandragupta III | Skandagupta,1.7306213761983118
+V18_H_TRI_DINO_SBL_50,G0464_f5e633753932,Skandagupta,Skandagupta,1,1,Skandagupta | Kumaragupta III | Narasimhagupta I,2.547838598587381
+V18_H_TRI_DINO_SBL_50,G0466_ae61548fb75f,Skandagupta,Chandragupta II,0,1,Chandragupta II | Skandagupta | Narasimhagupta I,1.8259001654137754
+V18_H_TRI_DINO_SBL_50,G0468_7fe08cd79c43,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Later Gupta and Hunic King,1.8724174735084476
+V18_H_TRI_DINO_SBL_50,G0472_e131e1d74cbb,Skandagupta,Skandagupta,1,1,Skandagupta | Jayagupta | Kumaragupta II,1.309063099477466
+V18_H_TRI_DINO_SBL_50,G0487_79d2ea62d389,Skandagupta,Later Gupta and Hunic King,0,1,Later Gupta and Hunic King | Skandagupta | Parakramaditya,1.2444010723440566
+V18_H_TRI_DINO_SBL_50,G0496_0096ea7f8278,Vishnugupta,Vishnugupta,1,1,Vishnugupta | Chandragupta II | Skandagupta,2.9160834900458203
+V18_H_TRI_DINO_SBL_50,G0498_2149cd1dae89,Vishnugupta,Vishnugupta,1,1,Vishnugupta | Jayagupta | Kumaragupta III,2.5123332055273515
+V18_H_TRI_DINO_SBL_50,G0501_89db5c499815,Vishnugupta,Vishnugupta,1,1,Vishnugupta | Ghatotkachagupta | Chandragupta II,1.7071659987819112
+V18_J_FULL_BALANCED_HYBRID,G0001_26ed10409207,Budhagupta,Budhagupta,1,1,Budhagupta | Narasimhagupta I | Kumaragupta II,1.8235740225061146
+V18_J_FULL_BALANCED_HYBRID,G0005_998857fe93ab,Chandragupta I,Samudragupta,0,0,Samudragupta | Chandragupta II | Parakramaditya,1.4751027117744966
+V18_J_FULL_BALANCED_HYBRID,G0011_c5807d704b55,Chandragupta I,Chandragupta I,1,1,Chandragupta I | Kumaragupta III | Samudragupta,1.94568180861295
+V18_J_FULL_BALANCED_HYBRID,G0018_0316122bb445,Chandragupta I,Kumaragupta I,0,0,Kumaragupta I | Chandragupta II | Jayagupta,1.4259938548197884
+V18_J_FULL_BALANCED_HYBRID,G0027_74b6b55aad87,Chandragupta I,Chandragupta I,1,1,Chandragupta I | Samudragupta | Chandragupta II,2.102881392621286
+V18_J_FULL_BALANCED_HYBRID,G0029_2105d532f376,Chandragupta I,Samudragupta,0,1,Samudragupta | Chandragupta I | Chandragupta II,1.6720050572983396
+V18_J_FULL_BALANCED_HYBRID,G0030_c54879e25770,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Samudragupta,1.3253769114764913
+V18_J_FULL_BALANCED_HYBRID,G0031_21511dfdeb1c,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,1.5617972602048042
+V18_J_FULL_BALANCED_HYBRID,G0033_b0e48e04ddb7,Chandragupta II,Parakramaditya,0,1,Parakramaditya | Samudragupta | Chandragupta II,1.3881059456220153
+V18_J_FULL_BALANCED_HYBRID,G0036_e2ab0f22e268,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Skandagupta,1.860392388255592
+V18_J_FULL_BALANCED_HYBRID,G0038_08c400c9d425,Chandragupta II,Jayagupta,0,0,Jayagupta | Vainyagupta | Budhagupta,1.226336719866846
+V18_J_FULL_BALANCED_HYBRID,G0039_749e0379da14,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Vishnugupta | Kumaragupta I,2.0363741133165525
+V18_J_FULL_BALANCED_HYBRID,G0042_39b878dd7874,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Narasimhagupta I,2.1555714775698744
+V18_J_FULL_BALANCED_HYBRID,G0066_a8f313c9841c,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,2.581871843538419
+V18_J_FULL_BALANCED_HYBRID,G0067_13b64b660530,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Kumaragupta I,2.357908384109198
+V18_J_FULL_BALANCED_HYBRID,G0068_da7cd1c82e59,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Kumaragupta I,2.532300288825117
+V18_J_FULL_BALANCED_HYBRID,G0075_563ea03ce9da,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Narasimhagupta I,1.9846968798994704
+V18_J_FULL_BALANCED_HYBRID,G0077_1a2a6cd93196,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta I | Samudragupta,1.5503684080413815
+V18_J_FULL_BALANCED_HYBRID,G0078_2800cc3bf9ec,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta III,2.1395341001421233
+V18_J_FULL_BALANCED_HYBRID,G0080_86436d0ba0b1,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta I,1.9151181741292231
+V18_J_FULL_BALANCED_HYBRID,G0081_7ffcc5a48321,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Parakramaditya,1.9966214386557153
+V18_J_FULL_BALANCED_HYBRID,G0083_6a40fe7aa16e,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Narasimhagupta I,2.485485928079576
+V18_J_FULL_BALANCED_HYBRID,G0085_29044afdf0c7,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta III,1.4683153030564238
+V18_J_FULL_BALANCED_HYBRID,G0093_926ebd61c2ec,Chandragupta II,Ghatotkachagupta,0,1,Ghatotkachagupta | Chandragupta II | Chandragupta I,1.442925489042521
+V18_J_FULL_BALANCED_HYBRID,G0094_33bd025d8f5f,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Skandagupta,2.4116307748999986
+V18_J_FULL_BALANCED_HYBRID,G0095_d404a44fe1e9,Chandragupta II,Ghatotkachagupta,0,0,Ghatotkachagupta | Kumaragupta III | Jayagupta,1.5194510586704673
+V18_J_FULL_BALANCED_HYBRID,G0100_264668cb4d92,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Kumaragupta I,2.597215994760669
+V18_J_FULL_BALANCED_HYBRID,G0105_67c51ac1baf4,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Chandragupta III,1.9287646482718213
+V18_J_FULL_BALANCED_HYBRID,G0111_06b906a54d25,Chandragupta II,Vainyagupta,0,1,Vainyagupta | Chandragupta III | Chandragupta II,1.1484069278201667
+V18_J_FULL_BALANCED_HYBRID,G0114_dad7a16a6f97,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta II | Kumaragupta I,1.0429938880227962
+V18_J_FULL_BALANCED_HYBRID,G0116_f1459c798526,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Narasimhagupta I,2.5992801017808205
+V18_J_FULL_BALANCED_HYBRID,G0117_d9c4e9f72890,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta I | Kumaragupta I,1.7893768317803078
+V18_J_FULL_BALANCED_HYBRID,G0126_eb55678f7b11,Chandragupta II,Kumaragupta I,0,1,Kumaragupta I | Chandragupta III | Chandragupta II,1.1401484529520536
+V18_J_FULL_BALANCED_HYBRID,G0128_1d862b3dc62a,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Chandragupta III,2.5643153222159225
+V18_J_FULL_BALANCED_HYBRID,G0138_5ccb5fe7d45a,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Samacharadeva,1.490428531516439
+V18_J_FULL_BALANCED_HYBRID,G0143_6710c91a332e,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Narasimhagupta I,1.5950094981424132
+V18_J_FULL_BALANCED_HYBRID,G0154_35e9cb10490c,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Samudragupta,2.010544560205392
+V18_J_FULL_BALANCED_HYBRID,G0161_a92c0c291776,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta III,2.5011820485972134
+V18_J_FULL_BALANCED_HYBRID,G0164_0fcef32d793e,Chandragupta II,Samacharadeva,0,0,Samacharadeva | Vishnugupta | Narasimhagupta I,0.8316091157155827
+V18_J_FULL_BALANCED_HYBRID,G0178_742a0bacf2ae,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Kumaragupta I,2.796205916877095
+V18_J_FULL_BALANCED_HYBRID,G0180_5392be7574d3,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Kumaragupta I,2.1822166616940124
+V18_J_FULL_BALANCED_HYBRID,G0193_7dade79199df,Chandragupta II,Kumaragupta I,0,1,Kumaragupta I | Chandragupta II | Vishnugupta,1.3117731234992576
+V18_J_FULL_BALANCED_HYBRID,G0202_d7d6cc372bf7,Chandragupta II,Chandragupta I,0,1,Chandragupta I | Chandragupta II | Samudragupta,1.6493162257501368
+V18_J_FULL_BALANCED_HYBRID,G0204_cd680b6b96d4,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Vishnugupta,1.6860704719076614
+V18_J_FULL_BALANCED_HYBRID,G0208_0e3b2bf01593,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Chandragupta III,2.0129404030769456
+V18_J_FULL_BALANCED_HYBRID,G0213_7298df505997,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Chandragupta III,1.9692448839873602
+V18_J_FULL_BALANCED_HYBRID,G0227_6cf7708652ad,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Skandagupta,1.9485850321064937
+V18_J_FULL_BALANCED_HYBRID,G0229_864f260142c4,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Kumaragupta I,2.1093758859012475
+V18_J_FULL_BALANCED_HYBRID,G0235_2f8b35bfd8e5,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Ghatotkachagupta | Chandragupta III,1.6665682783110154
+V18_J_FULL_BALANCED_HYBRID,G0255_1a3f42845d3d,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Jayagupta | Kumaragupta I,1.5922553112801812
+V18_J_FULL_BALANCED_HYBRID,G0259_dbd8b73cbae6,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta I | Chandragupta III,1.4892492312440602
+V18_J_FULL_BALANCED_HYBRID,G0262_c647bbc7adcf,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samudragupta | Kumaragupta I,2.327742072980116
+V18_J_FULL_BALANCED_HYBRID,G0264_9e01a9ab38f8,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Narasimhagupta I,2.565676780795462
+V18_J_FULL_BALANCED_HYBRID,G0274_026fc85a562c,Chandragupta III,Chandragupta III,1,1,Chandragupta III | Skandagupta | Kumaragupta III,1.4675254955576795
+V18_J_FULL_BALANCED_HYBRID,G0279_f37308b33c67,Chandragupta III,Chandragupta III,1,1,Chandragupta III | Narasimhagupta II | Vishnugupta,2.0892915009707234
+V18_J_FULL_BALANCED_HYBRID,G0283_4e046c5c3807,Chandragupta III,Chandragupta III,1,1,Chandragupta III | Chandragupta II | Kumaragupta I,1.7453453842819084
+V18_J_FULL_BALANCED_HYBRID,G0286_00738c6820ac,Jayagupta,Vishnugupta,0,1,Vishnugupta | Jayagupta | Chandragupta III,1.6063302569575104
+V18_J_FULL_BALANCED_HYBRID,G0296_8161df478f98,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Samacharadeva | Chandragupta II,1.46198886579291
+V18_J_FULL_BALANCED_HYBRID,G0299_e62e375f4d2f,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Ghatotkachagupta,1.4300894034245852
+V18_J_FULL_BALANCED_HYBRID,G0300_2db39b79c77b,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Skandagupta | Narasimhagupta II,1.3657447925514499
+V18_J_FULL_BALANCED_HYBRID,G0307_782818221626,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Skandagupta,1.5791469524028876
+V18_J_FULL_BALANCED_HYBRID,G0317_804417c5ee78,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Samudragupta | Chandragupta II,1.672943822097364
+V18_J_FULL_BALANCED_HYBRID,G0318_aa47d69583ce,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Narasimhagupta II,1.5366978331289156
+V18_J_FULL_BALANCED_HYBRID,G0320_7f712f29836f,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Ghatotkachagupta,1.4517910616650236
+V18_J_FULL_BALANCED_HYBRID,G0326_26c0e2e8be16,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Skandagupta,2.182558336315203
+V18_J_FULL_BALANCED_HYBRID,G0327_b72aaccff743,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Narasimhagupta I,1.6872238362019252
+V18_J_FULL_BALANCED_HYBRID,G0328_a458dfef54c6,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Chandragupta II | Kumaragupta III,1.4613341064295402
+V18_J_FULL_BALANCED_HYBRID,G0337_46cfe0977114,Kumaragupta I,Vishnugupta,0,0,Vishnugupta | Ghatotkachagupta | Kumaragupta III,1.6453793762514852
+V18_J_FULL_BALANCED_HYBRID,G0350_3a90a07b1ede,Kumaragupta I,Chandragupta II,0,1,Chandragupta II | Kumaragupta I | Narasimhagupta I,1.9533372941858191
+V18_J_FULL_BALANCED_HYBRID,G0355_080792fa0c7f,Kumaragupta II,Samacharadeva,0,1,Samacharadeva | Kumaragupta II | Skandagupta,1.3914170236283216
+V18_J_FULL_BALANCED_HYBRID,G0368_9458116b12f7,Kumaragupta III,Kumaragupta III,1,1,Kumaragupta III | Narasimhagupta II | Vishnugupta,1.7915496241899453
+V18_J_FULL_BALANCED_HYBRID,G0373_16edf9e02dd0,Later Gupta and Hunic King,Later Gupta and Hunic King,1,1,Later Gupta and Hunic King | Parakramaditya | Budhagupta,1.8646049189409732
+V18_J_FULL_BALANCED_HYBRID,G0383_2130081d7b50,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Chandragupta II | Skandagupta,2.390073741908463
+V18_J_FULL_BALANCED_HYBRID,G0387_333dbb1061f5,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Chandragupta II | Skandagupta,2.1696255315248654
+V18_J_FULL_BALANCED_HYBRID,G0389_82b0e9d19b31,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Kumaragupta II | Chandragupta II,1.8099075711896295
+V18_J_FULL_BALANCED_HYBRID,G0393_0b07bc4adada,Narasimhagupta I,Narasimhagupta I,1,1,Narasimhagupta I | Chandragupta II | Samacharadeva,1.712982433159736
+V18_J_FULL_BALANCED_HYBRID,G0397_9abe1f8d427f,Narasimhagupta II,Narasimhagupta I,0,1,Narasimhagupta I | Narasimhagupta II | Skandagupta,1.7554622063531145
+V18_J_FULL_BALANCED_HYBRID,G0409_2deaa1a416e0,Samudragupta,Samudragupta,1,1,Samudragupta | Samacharadeva | Chandragupta II,2.60849865085341
+V18_J_FULL_BALANCED_HYBRID,G0424_d22d4cd35a24,Samudragupta,Samudragupta,1,1,Samudragupta | Jayagupta | Chandragupta I,2.911520379834212
+V18_J_FULL_BALANCED_HYBRID,G0426_d2b141141bf2,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta II | Chandragupta I,2.868513255345199
+V18_J_FULL_BALANCED_HYBRID,G0428_fcf351b00eef,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta II | Chandragupta I,2.7722098425533397
+V18_J_FULL_BALANCED_HYBRID,G0432_390bed7c55ee,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Kumaragupta I,2.8860170496077577
+V18_J_FULL_BALANCED_HYBRID,G0433_91f78ba6e38b,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Kumaragupta II,2.5085948304384535
+V18_J_FULL_BALANCED_HYBRID,G0434_b8a3b5b910cd,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta I | Jayagupta,2.511924568272923
+V18_J_FULL_BALANCED_HYBRID,G0440_0a83731f7884,Samudragupta,Samudragupta,1,1,Samudragupta | Chandragupta II | Chandragupta I,2.6865296750143375
+V18_J_FULL_BALANCED_HYBRID,G0449_b04baf595a7a,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Kumaragupta I,1.91199184647961
+V18_J_FULL_BALANCED_HYBRID,G0453_11e3a352fb57,Skandagupta,Skandagupta,1,1,Skandagupta | Narasimhagupta I | Chandragupta II,2.052594017585553
+V18_J_FULL_BALANCED_HYBRID,G0454_fb12b5084553,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Kumaragupta III,2.2307006424121307
+V18_J_FULL_BALANCED_HYBRID,G0455_47cdbb1b64e6,Skandagupta,Chandragupta II,0,1,Chandragupta II | Skandagupta | Chandragupta III,1.656907705690806
+V18_J_FULL_BALANCED_HYBRID,G0464_f5e633753932,Skandagupta,Skandagupta,1,1,Skandagupta | Kumaragupta III | Narasimhagupta I,2.438362507268008
+V18_J_FULL_BALANCED_HYBRID,G0466_ae61548fb75f,Skandagupta,Chandragupta II,0,1,Chandragupta II | Skandagupta | Narasimhagupta I,1.7068373006098239
+V18_J_FULL_BALANCED_HYBRID,G0468_7fe08cd79c43,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Kumaragupta I,1.8248714229555287
+V18_J_FULL_BALANCED_HYBRID,G0472_e131e1d74cbb,Skandagupta,Skandagupta,1,1,Skandagupta | Jayagupta | Kumaragupta I,1.3668908419907453
+V18_J_FULL_BALANCED_HYBRID,G0487_79d2ea62d389,Skandagupta,Later Gupta and Hunic King,0,1,Later Gupta and Hunic King | Skandagupta | Parakramaditya,1.031927537412525
+V18_J_FULL_BALANCED_HYBRID,G0496_0096ea7f8278,Vishnugupta,Vishnugupta,1,1,Vishnugupta | Chandragupta II | Skandagupta,2.9360713715773796
+V18_J_FULL_BALANCED_HYBRID,G0498_2149cd1dae89,Vishnugupta,Vishnugupta,1,1,Vishnugupta | Jayagupta | Kumaragupta III,2.4926807184761555
+V18_J_FULL_BALANCED_HYBRID,G0501_89db5c499815,Vishnugupta,Vishnugupta,1,1,Vishnugupta | Ghatotkachagupta | Chandragupta II,1.7341833017178283

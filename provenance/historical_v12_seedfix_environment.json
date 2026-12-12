@@ -1,0 +1,25 @@
+{
+  "original_v12_seed": 20261018,
+  "runtime": {
+    "python": "3.13.5",
+    "torch_float32_matmul_precision": "high",
+    "torch_cuda_available": true,
+    "torch_cuda_version": "11.8",
+    "numpy": "2.5.4",
+    "scipy": "1.16.0",
+    "scikit-learn": "1.9.1",
+    "torch": "2.7.1+cu118",
+    "torchvision": "0.22.1",
+    "opencv-python": "4.12.0.88",
+    "pillow": "13.0.0"
+  },
+  "device": "cuda",
+  "backbone_state_sha256": "6221ecfb7503373babab23666f6b5e7c4b91e48d88191b7df8e3c06efeba50cc",
+  "source_sha256": {
+    "p0": "2241362705cb230ab8503c1c86e03e552c90d1f0c877cf78c1cf96f20a3a7d50",
+    "v10": "079c9c5b629ef04a03cf4d77807b194900e9ace542704d62b29b63a28a50cf1f",
+    "v11": "8057e892b9fe8f3c901ca2e24826edce9ff751f664296f46ddaf130553778818",
+    "v12": "f6c3fdd9778d046256e4efbc814dd7f232f19c16789d29a65bae01390a8d5b7f"
+  },
+  "reference_predictions_sha256": "3514d7d28be60cfa0a4ce396c365f325fb0125ed0729b399aaa30387dce2f08b"
+}

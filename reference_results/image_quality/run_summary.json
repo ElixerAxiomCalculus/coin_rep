@@ -1,0 +1,21 @@
+{
+  "source_specimens": 507,
+  "selected_specimens": 507,
+  "complete_specimens": 507,
+  "failed_specimens": 0,
+  "incomplete_specimens": [],
+  "variants": [
+    "RAW_RGB",
+    "GRAY",
+    "CLAHE_GRAY",
+    "BICUBIC_RGB_X4",
+    "BICUBIC_CLAHE_X4",
+    "ESRGAN_RGB_X4",
+    "ESRGAN_CLAHE_X4"
+  ],
+  "total_output_images": 7098,
+  "runtime_seconds": 770.531,
+  "input_directory": "data",
+  "output_directory": "Image Processing/enhancement_study",
+  "note": "All comparison metrics are descriptive low-resolution self-consistency metrics, not historical-feature fidelity ground truth. Ruler classification is required for downstream utility."
+}

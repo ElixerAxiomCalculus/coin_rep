@@ -1,0 +1,19 @@
+{
+  "specimens": 507,
+  "classes": 18,
+  "exact_duplicate_groups": 0,
+  "near_duplicate_candidates": 6,
+  "duplicate_components": 4,
+  "cross_class_components": [],
+  "source_map_available": false,
+  "manual_regions": {
+    "head": 160,
+    "arrow": 100,
+    "bow": 100,
+    "chestplate": 100,
+    "goddess_figure": 100,
+    "left_hand_item": 100,
+    "right_hand_item": 100
+  },
+  "interpretation": "dHash candidates are not verified identical coins; grouped conservatively to avoid suspected leakage"
+}

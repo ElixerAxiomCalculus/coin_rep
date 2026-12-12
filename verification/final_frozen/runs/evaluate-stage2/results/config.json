@@ -1,0 +1,25 @@
+{
+  "split_sha256": "295629959934fe16cba364a3c24d6dfa4c88c8caa96c1a3beb177baa93c441fc",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "profiles": [
+    "V12_LOCKED",
+    "V16_DINO_FIXED_50",
+    "V18_A_B14_DENSE_50",
+    "V18_B_ROT5_B14_50",
+    "DINO_L14_REG_ROT5",
+    "CONVNEXT_BASE_ROT5",
+    "V18_G_DUAL_DINO_SB_50",
+    "V18_H_TRI_DINO_SBL_50",
+    "V18_I_QUAD_BACKBONE_50",
+    "V18_J_FULL_BALANCED_HYBRID"
+  ],
+  "fingerprints": {
+    "resnet_sha": "6221ecfb7503373babab23666f6b5e7c4b91e48d88191b7df8e3c06efeba50cc",
+    "s14_sha": "190859844203f530e178165b42ed96c811144b0c1945d8b8e8306e68e468ab48",
+    "b14_sha": "69366bd19cee297e8423d5f0a6b08977330937d9d7def3112807724f761f10dc",
+    "l14_sha": "21ebe0563fe2cda934a7b7d966ebfa7213d6785b959a5185ecb743bb1e001115",
+    "cnx_sha": "2d032b6f04cf300a9507794a59e6cb2c49ed8243c6e8d3c1687f5adb934d0524"
+  },
+  "holdout_evaluated": false
+}

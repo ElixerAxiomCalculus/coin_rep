@@ -1,0 +1,19 @@
+{
+  "frozen_split_sha256": "295629959934fe16cba364a3c24d6dfa4c88c8caa96c1a3beb177baa93c441fc",
+  "tiffs_verified": 507,
+  "decoded_views_by_status": {
+    "decoded_pixels_match": 1005,
+    "regenerated_from_verified_tiff": 1014,
+    "exact_file_bytes": 9
+  },
+  "annotation_rows": {
+    "arrow": 100,
+    "bow": 100,
+    "chestplate": 100,
+    "goddess_figure": 100,
+    "left_hand_item": 100,
+    "right_hand_item": 100,
+    "head": 160
+  },
+  "development_folds_verified": 10
+}

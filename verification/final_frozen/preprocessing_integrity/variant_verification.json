@@ -1,0 +1,26 @@
+{
+  "variants_verified": {
+    "BICUBIC_CLAHE_X4": 1014,
+    "BICUBIC_RGB_X4": 1014,
+    "CLAHE_GRAY": 1014,
+    "GRAY": 1014,
+    "RAW_RGB": 1014
+  },
+  "preparation_provenance": {
+    "frozen_split_sha256": "295629959934fe16cba364a3c24d6dfa4c88c8caa96c1a3beb177baa93c441fc",
+    "variant_manifest_sha256": "91518b86ff45a7531f992ae8912197dac673bf5fd6b6665255696680b1d98d58",
+    "prepared_fingerprints_sha256": "6fab0be5666a5ec4b0867769ce4c0c00bc9e50f28574576ff69f25af2f92f7db",
+    "real_esrgan_checkpoint_sha256": null,
+    "prepared_variants": [
+      "BICUBIC_CLAHE_X4",
+      "BICUBIC_RGB_X4",
+      "CLAHE_GRAY",
+      "GRAY",
+      "RAW_RGB"
+    ],
+    "reference_scope": "historical decoded-pixel identity for RAW_RGB only"
+  },
+  "historical_pixel_references": [
+    "RAW_RGB"
+  ]
+}

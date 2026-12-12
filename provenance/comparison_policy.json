@@ -1,0 +1,6 @@
+﻿{
+  "archived_metric_absolute_tolerance": 1e-12,
+  "generated_prediction_policy": "Exact top-1 label and ordered top-3 list after one-to-one key alignment; missing and additional keys fail comparison.",
+  "generated_metric_policy": "Report observed absolute differences at full precision. No acceptance tolerance for a changed prediction. The archived arithmetic tolerance only accounts for summation and text roundoff.",
+  "rationale": "Prediction reaggregation is deterministic counting followed by double-precision division. Separate numerical diagnostics from evidence of identical model, inputs and decisions."
+}

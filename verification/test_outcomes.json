@@ -1,0 +1,29 @@
+{
+  "automated_suite": {
+    "command": "python -B -m unittest discover -s tests -v",
+    "passed": 11,
+    "failed": 0,
+    "skipped": 0,
+    "real_data_inputs": "Independently acquired pinned TIFFs and regenerated PNGs",
+    "observed_seconds": 9.36
+  },
+  "standalone_windows_copy": {
+    "prepare_data": "PASS",
+    "verify_data": "PASS",
+    "doctor": "PASS",
+    "real_cpu_smoke": "PASS"
+  },
+  "real_cuda_smoke": "PASS",
+  "reserve_acknowledgement": {
+    "reserve_without_flag_exit_code": 2,
+    "all_without_flag_exit_code": 2
+  },
+  "archive_metric_reaggregation": "PASS",
+  "public_dataset_archive_acquisition": "PASS",
+  "figure_quality_review": "Figures 2?4 reviewed after SVG and high-resolution PNG generation",
+  "outstanding": [
+    "Figure 1 image permission",
+    "Linux execution",
+    "Full CPU experiment run"
+  ]
+}

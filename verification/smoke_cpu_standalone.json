@@ -1,0 +1,25 @@
+{
+  "specimens": 45,
+  "train": 27,
+  "validation": 18,
+  "feature_dimensions": {
+    "resnet50": 4096,
+    "fan_lbp": 4096,
+    "spatial_rootsift": 1280,
+    "surface_texture_chromaticity": 1382,
+    "chestplate_resnet50": 2048
+  },
+  "sift_training_descriptors": 6912,
+  "chestplate_training_boxes": 12,
+  "chestplate_prior": [
+    42.88346862792969,
+    35.55555725097656,
+    88.84552764892578,
+    81.17073059082031
+  ],
+  "score_shape": [
+    18,
+    18
+  ],
+  "classification_profile": "Historical V12 comparator plus V18 surface extraction"
+}

@@ -1,0 +1,37 @@
+seed,fold,specimen_id,true_category,baseline_prediction,final_prediction,baseline_correct,final_correct,baseline_top3,final_top3
+11,1,G0059_e8d5cd5da621,Chandragupta II,Kumaragupta I,Chandragupta III,0,0,Kumaragupta I | Chandragupta III | Narasimhagupta II,Chandragupta III | Kumaragupta I | Narasimhagupta II
+11,1,G0129_84df1b78121d,Chandragupta II,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Kumaragupta I,Chandragupta II | Kumaragupta I | Skandagupta
+11,2,G0063_36895c185483,Chandragupta II,Later Gupta and Hunic King,Chandragupta III,0,0,Later Gupta and Hunic King | Chandragupta III | Kumaragupta I,Chandragupta III | Later Gupta and Hunic King | Kumaragupta I
+11,2,G0195_76432cc344ef,Chandragupta II,Chandragupta III,Chandragupta III,0,0,Chandragupta III | Narasimhagupta II | Kumaragupta I,Chandragupta III | Narasimhagupta II | Chandragupta II
+11,2,G0245_db005b1bf68f,Chandragupta II,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Chandragupta III,Chandragupta II | Skandagupta | Kumaragupta I
+11,2,G0258_9e24445eef04,Chandragupta II,Kumaragupta I,Kumaragupta I,0,0,Kumaragupta I | Chandragupta II | Narasimhagupta I,Kumaragupta I | Chandragupta II | Skandagupta
+11,2,G0266_9800493fdb97,Chandragupta II,Budhagupta,Later Gupta and Hunic King,0,0,Budhagupta | Later Gupta and Hunic King | Samacharadeva,Later Gupta and Hunic King | Budhagupta | Samacharadeva
+11,2,G0339_61ef8f7a6f89,Kumaragupta I,Kumaragupta I,Kumaragupta I,1,1,Kumaragupta I | Kumaragupta II | Chandragupta II,Kumaragupta I | Chandragupta II | Kumaragupta II
+11,2,G0375_9369ef9f7ca1,Later Gupta and Hunic King,Parakramaditya,Parakramaditya,0,0,Parakramaditya | Kumaragupta I | Chandragupta II,Parakramaditya | Chandragupta II | Kumaragupta I
+23,1,G0063_36895c185483,Chandragupta II,Chandragupta III,Chandragupta III,0,0,Chandragupta III | Kumaragupta I | Later Gupta and Hunic King,Chandragupta III | Kumaragupta I | Vishnugupta
+23,1,G0249_b4f22528709a,Chandragupta II,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta I,Chandragupta II | Kumaragupta I | Later Gupta and Hunic King
+23,2,G0242_5fe22198ab3d,Chandragupta II,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Samacharadeva | Chandragupta I,Chandragupta II | Samacharadeva | Kumaragupta I
+23,2,G0271_4b330042a52f,Chandragupta III,Chandragupta III,Chandragupta III,1,1,Chandragupta III | Kumaragupta I | Skandagupta,Chandragupta III | Skandagupta | Kumaragupta I
+23,2,G0379_9258e73932d1,Narasimhagupta I,Vishnugupta,Vishnugupta,0,0,Vishnugupta | Chandragupta II | Kumaragupta I,Vishnugupta | Chandragupta II | Kumaragupta III
+37,1,G0059_e8d5cd5da621,Chandragupta II,Kumaragupta I,Kumaragupta I,0,0,Kumaragupta I | Chandragupta III | Jayagupta,Kumaragupta I | Jayagupta | Chandragupta III
+37,1,G0074_dabe31e537ef,Chandragupta II,Kumaragupta I,Kumaragupta I,0,0,Kumaragupta I | Chandragupta III | Chandragupta II,Kumaragupta I | Chandragupta II | Chandragupta III
+37,1,G0120_928dd08cbae6,Chandragupta II,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta I | Kumaragupta I,Chandragupta II | Chandragupta I | Jayagupta
+37,1,G0155_811a636a5ff9,Chandragupta II,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Kumaragupta I,Chandragupta II | Chandragupta III | Samudragupta
+37,1,G0314_a5578b454699,Kumaragupta I,Chandragupta II,Chandragupta II,0,0,Chandragupta II | Kumaragupta I | Vishnugupta,Chandragupta II | Kumaragupta I | Samacharadeva
+37,1,G0367_0a0e0c849e7e,Kumaragupta III,Kumaragupta III,Kumaragupta III,1,1,Kumaragupta III | Jayagupta | Vainyagupta,Kumaragupta III | Jayagupta | Vishnugupta
+37,1,G0396_4a6b6975107e,Narasimhagupta II,Kumaragupta III,Vishnugupta,0,0,Kumaragupta III | Vishnugupta | Narasimhagupta II,Vishnugupta | Kumaragupta III | Narasimhagupta II
+37,2,G0199_f07abe36ecad,Chandragupta II,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Samacharadeva,Chandragupta II | Kumaragupta I | Later Gupta and Hunic King
+37,2,G0245_db005b1bf68f,Chandragupta II,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Narasimhagupta I | Samudragupta,Chandragupta II | Narasimhagupta I | Kumaragupta I
+37,2,G0321_100e24fdf1e5,Kumaragupta I,Chandragupta II,Chandragupta II,0,0,Chandragupta II | Chandragupta III | Skandagupta,Chandragupta II | Skandagupta | Chandragupta III
+37,2,G0386_34f45ccecaf5,Narasimhagupta I,Later Gupta and Hunic King,Later Gupta and Hunic King,0,0,Later Gupta and Hunic King | Chandragupta II | Budhagupta,Later Gupta and Hunic King | Chandragupta II | Skandagupta
+37,2,G0399_3cfccc5f2396,Narasimhagupta II,Kumaragupta III,Kumaragupta III,0,0,Kumaragupta III | Narasimhagupta I | Kumaragupta I,Kumaragupta III | Narasimhagupta I | Narasimhagupta II
+53,1,G0118_f644ef70a545,Chandragupta II,Samudragupta,Samudragupta,0,0,Samudragupta | Jayagupta | Chandragupta II,Samudragupta | Later Gupta and Hunic King | Jayagupta
+53,1,G0308_ae55babda3c2,Kumaragupta I,Skandagupta,Skandagupta,0,0,Skandagupta | Kumaragupta I | Kumaragupta III,Skandagupta | Kumaragupta I | Chandragupta II
+53,2,G0301_545cb29bd3c8,Kumaragupta I,Later Gupta and Hunic King,Later Gupta and Hunic King,0,0,Later Gupta and Hunic King | Kumaragupta III | Chandragupta II,Later Gupta and Hunic King | Chandragupta II | Kumaragupta III
+53,2,G0359_05f33ca1e887,Kumaragupta II,Later Gupta and Hunic King,Later Gupta and Hunic King,0,0,Later Gupta and Hunic King | Skandagupta | Narasimhagupta I,Later Gupta and Hunic King | Skandagupta | Parakramaditya
+53,2,G0505_e7e034d49032,Vishnugupta,Kumaragupta III,Kumaragupta III,0,0,Kumaragupta III | Ghatotkachagupta | Narasimhagupta II,Kumaragupta III | Narasimhagupta II | Ghatotkachagupta
+71,1,G0201_d9364cb4690f,Chandragupta II,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Kumaragupta I | Chandragupta I,Chandragupta II | Kumaragupta I | Samudragupta
+71,1,G0293_00f7d7bf124c,Kumaragupta I,Chandragupta II,Chandragupta II,0,0,Chandragupta II | Kumaragupta I | Chandragupta III,Chandragupta II | Kumaragupta I | Vishnugupta
+71,2,G0008_9ff0dad86914,Chandragupta I,Chandragupta I,Chandragupta I,1,1,Chandragupta I | Kumaragupta III | Samudragupta,Chandragupta I | Kumaragupta III | Jayagupta
+71,2,G0186_b7bc7e9119ff,Chandragupta II,Chandragupta III,Chandragupta II,0,1,Chandragupta III | Chandragupta II | Skandagupta,Chandragupta II | Chandragupta III | Skandagupta
+71,2,G0341_29019ab45412,Kumaragupta I,Jayagupta,Jayagupta,0,0,Jayagupta | Kumaragupta I | Chandragupta III,Jayagupta | Kumaragupta I | Narasimhagupta II

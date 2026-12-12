@@ -1,0 +1,151 @@
+{
+  "evaluated_utc": "2026-12-12T13:54:12.360692+00:00",
+  "split_sha256": "295629959934fe16cba364a3c24d6dfa4c88c8caa96c1a3beb177baa93c441fc",
+  "dev_training_count": 410,
+  "holdout_count": 97,
+  "metrics": [
+    {
+      "profile": "V12_LOCKED",
+      "correct_top1": 67,
+      "correct_top3": 89,
+      "n_specimens": 97,
+      "classes_with_true_support": 14,
+      "macro_f1_present_classes": 0.5483589927198949,
+      "macro_f1_all18": 0.42650143878214053,
+      "balanced_accuracy_present_classes": 0.6457193515704154,
+      "accuracy": 0.6907216494845361,
+      "top3_accuracy": 0.9175257731958762,
+      "accuracy_wilson_95_low": 0.5929541644404,
+      "accuracy_wilson_95_high": 0.7739584172765066
+    },
+    {
+      "profile": "V16_DINO_FIXED_50",
+      "correct_top1": 68,
+      "correct_top3": 89,
+      "n_specimens": 97,
+      "classes_with_true_support": 14,
+      "macro_f1_present_classes": 0.4606946726907533,
+      "macro_f1_all18": 0.3583180787594748,
+      "balanced_accuracy_present_classes": 0.5367190138466734,
+      "accuracy": 0.7010309278350515,
+      "top3_accuracy": 0.9175257731958762,
+      "accuracy_wilson_95_low": 0.603692047836377,
+      "accuracy_wilson_95_high": 0.7830536464057676
+    },
+    {
+      "profile": "V18_H_TRI_DINO_SBL_50",
+      "correct_top1": 74,
+      "correct_top3": 92,
+      "n_specimens": 97,
+      "classes_with_true_support": 14,
+      "macro_f1_present_classes": 0.6172799422799423,
+      "macro_f1_all18": 0.4801066217732884,
+      "balanced_accuracy_present_classes": 0.6756079027355623,
+      "accuracy": 0.7628865979381443,
+      "top3_accuracy": 0.9484536082474226,
+      "accuracy_wilson_95_low": 0.6692591230575402,
+      "accuracy_wilson_95_high": 0.8364852463360335
+    },
+    {
+      "profile": "V18_J_FULL_BALANCED_HYBRID",
+      "correct_top1": 74,
+      "correct_top3": 91,
+      "n_specimens": 97,
+      "classes_with_true_support": 14,
+      "macro_f1_present_classes": 0.6404266368552084,
+      "macro_f1_all18": 0.4981096064429398,
+      "balanced_accuracy_present_classes": 0.6756079027355623,
+      "accuracy": 0.7628865979381443,
+      "top3_accuracy": 0.9381443298969072,
+      "accuracy_wilson_95_low": 0.6692591230575402,
+      "accuracy_wilson_95_high": 0.8364852463360335
+    }
+  ],
+  "bootstrap_percentile_intervals": {
+    "V12_LOCKED": {
+      "macro_f1_present_classes": {
+        "p2_5": 0.4901958026145426,
+        "p97_5": 0.6243935794014576
+      },
+      "balanced_accuracy_present_classes": {
+        "p2_5": 0.6041860857818305,
+        "p97_5": 0.6886672576832151
+      },
+      "accuracy": {
+        "p2_5": 0.6185567010309279,
+        "p97_5": 0.7731958762886598
+      },
+      "top3_accuracy": {
+        "p2_5": 0.865979381443299,
+        "p97_5": 0.9587628865979382
+      }
+    },
+    "V16_DINO_FIXED_50": {
+      "macro_f1_present_classes": {
+        "p2_5": 0.3846536759561773,
+        "p97_5": 0.5428751548041931
+      },
+      "balanced_accuracy_present_classes": {
+        "p2_5": 0.48506585612968595,
+        "p97_5": 0.5957588230327592
+      },
+      "accuracy": {
+        "p2_5": 0.6288659793814433,
+        "p97_5": 0.7731958762886598
+      },
+      "top3_accuracy": {
+        "p2_5": 0.8762886597938144,
+        "p97_5": 0.9587628865979382
+      }
+    },
+    "V18_H_TRI_DINO_SBL_50": {
+      "macro_f1_present_classes": {
+        "p2_5": 0.5602722802832963,
+        "p97_5": 0.692212006014527
+      },
+      "balanced_accuracy_present_classes": {
+        "p2_5": 0.6335444106720703,
+        "p97_5": 0.7205842620736238
+      },
+      "accuracy": {
+        "p2_5": 0.6907216494845361,
+        "p97_5": 0.8350515463917526
+      },
+      "top3_accuracy": {
+        "p2_5": 0.8969072164948454,
+        "p97_5": 0.9896907216494846
+      }
+    },
+    "V18_J_FULL_BALANCED_HYBRID": {
+      "macro_f1_present_classes": {
+        "p2_5": 0.5840982221008594,
+        "p97_5": 0.701262588837033
+      },
+      "balanced_accuracy_present_classes": {
+        "p2_5": 0.6341865079365079,
+        "p97_5": 0.7172678149273893
+      },
+      "accuracy": {
+        "p2_5": 0.6907216494845361,
+        "p97_5": 0.8350515463917526
+      },
+      "top3_accuracy": {
+        "p2_5": 0.8865979381443299,
+        "p97_5": 0.979381443298969
+      }
+    }
+  },
+  "chest_prior_xyxy": [
+    42.05962371826172,
+    34.948509216308594,
+    89.58265686035156,
+    78.9159927368164
+  ],
+  "legend_box_xyxy": [
+    38.05962371826172,
+    41.54363250732422,
+    121.28997039794922,
+    105.83197784423828
+  ],
+  "caveat": "Reproduction of the previously examined internal reserve. V18-H and V18-J weights were fixed from grouped development evaluation."
+}

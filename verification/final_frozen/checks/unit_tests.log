@@ -1,0 +1,26 @@
+test_complete_metric_only_comparison (test_hardening.ComparisonTests.test_complete_metric_only_comparison) ... ok
+test_missing_and_additional_metric_rows_fail (test_hardening.ComparisonTests.test_missing_and_additional_metric_rows_fail) ... ok
+test_missing_and_unexpected_variants_fail (test_hardening.ComparisonTests.test_missing_and_unexpected_variants_fail) ... ok
+test_missing_metric_table_is_reported (test_hardening.ComparisonTests.test_missing_metric_table_is_reported) ... ok
+test_missing_prediction_file_and_missing_fields_are_reported (test_hardening.ComparisonTests.test_missing_prediction_file_and_missing_fields_are_reported) ... ok
+test_modified_metric_only_experiment_fails (test_hardening.ComparisonTests.test_modified_metric_only_experiment_fails) ... ok
+test_additional_variant_verification_rejects_tampered_pixels (test_hardening.PreparedVariantTests.test_additional_variant_verification_rejects_tampered_pixels) ... ok
+test_wrong_realesrgan_checkpoint_is_rejected (test_hardening.PreparedVariantTests.test_wrong_realesrgan_checkpoint_is_rejected) ... ok
+test_cache_disabling_and_invalidation (test_reproduction.ReproductionTests.test_cache_disabling_and_invalidation) ... ok
+test_dataset_counts_labels_ids_and_annotations (test_reproduction.ReproductionTests.test_dataset_counts_labels_ids_and_annotations) ... ok
+test_feature_dimensions_weights_and_svm (test_reproduction.ReproductionTests.test_feature_dimensions_weights_and_svm) ... <USER_PROFILE>\AppData\Roaming\Python\Python313\site-packages\skimage\feature\texture.py:385: UserWarning: Applying `local_binary_pattern` to floating-point images may give unexpected results when small numerical differences between adjacent pixels are present. It is recommended to use this function with images of integer dtype.
+  warnings.warn(
+ok
+test_fold_membership_and_group_boundaries (test_reproduction.ReproductionTests.test_fold_membership_and_group_boundaries) ... ok
+test_imports_and_syntax (test_reproduction.ReproductionTests.test_imports_and_syntax) ... ok
+test_metric_conventions_and_reference_aggregation (test_reproduction.ReproductionTests.test_metric_conventions_and_reference_aggregation) ... ok
+test_output_isolation_and_paths (test_reproduction.ReproductionTests.test_output_isolation_and_paths) ... ok
+test_real_data_verification (test_reproduction.ReproductionTests.test_real_data_verification) ... ok
+test_score_standardisation (test_reproduction.ReproductionTests.test_score_standardisation) ... ok
+test_training_only_anatomical_geometry (test_reproduction.ReproductionTests.test_training_only_anatomical_geometry) ... ok
+test_training_only_vocabulary_fitting (test_reproduction.ReproductionTests.test_training_only_vocabulary_fitting) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 7.132s
+
+OK

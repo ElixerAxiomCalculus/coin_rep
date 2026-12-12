@@ -1,0 +1,12 @@
+{
+  "prior_bundle_exit_code": 3,
+  "prior_bundle_incomplete_experiments": [],
+  "prior_bundle_resnet_diagnostic": {
+    "status": "METRICS_MATCH_PREDICTIONS_UNAVAILABLE",
+    "missing_variants": [],
+    "unexpected_variants": [],
+    "metric_disagreements": 0,
+    "prediction_evidence": "not_recorded_by_original_diagnostic"
+  },
+  "request_validation": "Five prepared variants and 5,070 views verified, optional checkpoint hash matched, and an unprepared Real-ESRGAN request was rejected before classification."
+}

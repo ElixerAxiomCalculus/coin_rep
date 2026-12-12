@@ -1,0 +1,32 @@
+{
+  "variants": [
+    "BICUBIC_CLAHE_X4",
+    "BICUBIC_RGB_X4",
+    "CLAHE_GRAY",
+    "ESRGAN_CLAHE_X4",
+    "ESRGAN_RGB_X4",
+    "GRAY",
+    "RAW_RGB"
+  ],
+  "specimens": 507,
+  "classes": 18,
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "model": "ResNet50 IMAGENET1K_V2 frozen + dual-view balanced LinearSVC",
+  "feature_extraction_seconds": {
+    "BICUBIC_CLAHE_X4": 36.326,
+    "BICUBIC_RGB_X4": 37.716,
+    "CLAHE_GRAY": 11.712,
+    "ESRGAN_CLAHE_X4": 35.603,
+    "ESRGAN_RGB_X4": 38.105,
+    "GRAY": 13.038,
+    "RAW_RGB": 14.19
+  },
+  "seconds": 318.921,
+  "warning": "Exploratory evaluation. Repeated use of the same CV seeds for selection biases final performance. This is a frozen-ResNet diagnostic, not yet the full V7 classifier."
+}

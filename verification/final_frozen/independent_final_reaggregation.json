@@ -1,0 +1,4 @@
+{
+  "stage2": "Verified fold and summary metrics, class metrics, confusion matrices, prediction consistency and paired results.",
+  "reserve": "Verified recorded metrics, per-category metrics, confusion matrices and class-stratified bootstrap."
+}

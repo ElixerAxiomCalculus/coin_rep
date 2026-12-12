@@ -1,0 +1,457 @@
+{
+  "reference": "archive",
+  "experiments": {
+    "evaluate-stage2": {
+      "metric_tables": {
+        "summary_metrics.csv": {
+          "missing_rows": [],
+          "additional_rows": [],
+          "missing_columns": [],
+          "missing_or_invalid_cells": [],
+          "compared_cells": 120,
+          "disagreements": 111
+        },
+        "fold_metrics.csv": {
+          "missing_rows": [],
+          "additional_rows": [],
+          "missing_columns": [],
+          "missing_or_invalid_cells": [],
+          "compared_cells": 900,
+          "disagreements": 161
+        },
+        "per_ruler_metrics.csv": {
+          "missing_rows": [],
+          "additional_rows": [],
+          "missing_columns": [],
+          "missing_or_invalid_cells": [],
+          "compared_cells": 1080,
+          "disagreements": 217
+        }
+      },
+      "metric_disagreements": 489,
+      "missing_variants": [],
+      "unexpected_variants": [],
+      "output_issues": [],
+      "missing_prediction_evidence": [],
+      "common": 20500,
+      "missing": 0,
+      "additional": 0,
+      "missing_prediction_rows": [],
+      "additional_prediction_rows": [],
+      "missing_prediction_fields": [],
+      "by_profile": {
+        "CONVNEXT_BASE_ROT5": {
+          "predictions": 2050,
+          "matching_top1": 2044,
+          "matching_ordered_top3": 2009
+        },
+        "DINO_L14_REG_ROT5": {
+          "predictions": 2050,
+          "matching_top1": 2038,
+          "matching_ordered_top3": 1977
+        },
+        "V12_LOCKED": {
+          "predictions": 2050,
+          "matching_top1": 2048,
+          "matching_ordered_top3": 2041
+        },
+        "V16_DINO_FIXED_50": {
+          "predictions": 2050,
+          "matching_top1": 2048,
+          "matching_ordered_top3": 2044
+        },
+        "V18_A_B14_DENSE_50": {
+          "predictions": 2050,
+          "matching_top1": 2048,
+          "matching_ordered_top3": 2039
+        },
+        "V18_B_ROT5_B14_50": {
+          "predictions": 2050,
+          "matching_top1": 2044,
+          "matching_ordered_top3": 1998
+        },
+        "V18_G_DUAL_DINO_SB_50": {
+          "predictions": 2050,
+          "matching_top1": 2044,
+          "matching_ordered_top3": 2002
+        },
+        "V18_H_TRI_DINO_SBL_50": {
+          "predictions": 2050,
+          "matching_top1": 2045,
+          "matching_ordered_top3": 2010
+        },
+        "V18_I_QUAD_BACKBONE_50": {
+          "predictions": 2050,
+          "matching_top1": 2049,
+          "matching_ordered_top3": 2015
+        },
+        "V18_J_FULL_BALANCED_HYBRID": {
+          "predictions": 2050,
+          "matching_top1": 2045,
+          "matching_ordered_top3": 2014
+        }
+      },
+      "matching_top1": 20453,
+      "matching_ordered_top3": 20149,
+      "prediction_evidence": "top1_and_ordered_top3_required",
+      "execution_provenance": {
+        "stage": "evaluate-stage2",
+        "execution": {
+          "python": "3.13.5",
+          "platform": "Windows",
+          "packages": {
+            "numpy": "2.5.4",
+            "pandas": "3.1.0",
+            "scipy": "1.16.0",
+            "scikit-learn": "1.9.1",
+            "scikit-image": "0.26.0",
+            "opencv-python": "4.12.0.88",
+            "Pillow": "13.0.0",
+            "joblib": "1.5.2",
+            "matplotlib": "3.10.3",
+            "torch": "2.7.1+cu118",
+            "torchvision": "0.22.1",
+            "threadpoolctl": "3.6.0"
+          },
+          "device": "cuda",
+          "machine": "AMD64",
+          "xformers_version": null,
+          "xformers_disabled": null,
+          "opencv_threads": 32,
+          "numerical_threadpools": [
+            {
+              "user_api": "blas",
+              "internal_api": "openblas",
+              "num_threads": 24,
+              "prefix": "libscipy_openblas",
+              "version": "0.3.34.106.0",
+              "threading_layer": "pthreads",
+              "architecture": "Haswell"
+            },
+            {
+              "user_api": "openmp",
+              "internal_api": "openmp",
+              "num_threads": 24,
+              "prefix": "libiomp",
+              "version": null
+            },
+            {
+              "user_api": "openmp",
+              "internal_api": "openmp",
+              "num_threads": 1,
+              "prefix": "libiomp",
+              "version": null
+            },
+            {
+              "user_api": "openmp",
+              "internal_api": "openmp",
+              "num_threads": 32,
+              "prefix": "vcomp",
+              "version": null
+            },
+            {
+              "user_api": "blas",
+              "internal_api": "openblas",
+              "num_threads": 24,
+              "prefix": "libscipy_openblas",
+              "version": "0.3.28",
+              "threading_layer": "pthreads",
+              "architecture": "Haswell"
+            }
+          ],
+          "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+          "compute_capability": [
+            8,
+            9
+          ],
+          "cuda_runtime": "11.8",
+          "nvidia_driver": [
+            "621.01"
+          ],
+          "cudnn": 90100,
+          "cudnn_benchmark": true,
+          "float32_matmul_precision": "high",
+          "cuda_matmul_allow_tf32": true,
+          "cudnn_allow_tf32": true,
+          "dense_amp": "float16",
+          "stored_features": "float32",
+          "torch_num_threads": 24
+        },
+        "historical_state_sha256": {
+          "resnet_sha": "6221ecfb7503373babab23666f6b5e7c4b91e48d88191b7df8e3c06efeba50cc",
+          "s14_sha": "190859844203f530e178165b42ed96c811144b0c1945d8b8e8306e68e468ab48",
+          "b14_sha": "69366bd19cee297e8423d5f0a6b08977330937d9d7def3112807724f761f10dc",
+          "l14_sha": "21ebe0563fe2cda934a7b7d966ebfa7213d6785b959a5185ecb743bb1e001115",
+          "cnx_sha": "2d032b6f04cf300a9507794a59e6cb2c49ed8243c6e8d3c1687f5adb934d0524"
+        },
+        "matched_state_sha256": {
+          "s14_sha": "190859844203f530e178165b42ed96c811144b0c1945d8b8e8306e68e468ab48",
+          "b14_sha": "69366bd19cee297e8423d5f0a6b08977330937d9d7def3112807724f761f10dc",
+          "resnet_sha": "6221ecfb7503373babab23666f6b5e7c4b91e48d88191b7df8e3c06efeba50cc",
+          "l14_sha": "21ebe0563fe2cda934a7b7d966ebfa7213d6785b959a5185ecb743bb1e001115",
+          "cnx_sha": "2d032b6f04cf300a9507794a59e6cb2c49ed8243c6e8d3c1687f5adb934d0524"
+        },
+        "checkpoint_sha256": {
+          "resnet50-11ad3fa6.pth": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+          "dinov2_vits14_pretrain.pth": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+          "dinov2_vitb14_reg4_pretrain.pth": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+          "dinov2_vitl14_reg4_pretrain.pth": "36e4deffbaef061a2576705b0c36f93621e2ae20bf6274694821b0b492551b51",
+          "convnext_base-6075fbad.pth": "6075fbad31c688f9ed013922a59daf0fc2f4dc12e6e43bc01fa840c7bd1ca2cd"
+        },
+        "sources": {
+          "dinov2_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+          "dinov2_python_tree_sha256": "d5c0d30362498cecc2ab4956c9fdde1b0f96ae440e561e44211575a8d7d04e38"
+        },
+        "data_integrity": {
+          "frozen_split_sha256": "295629959934fe16cba364a3c24d6dfa4c88c8caa96c1a3beb177baa93c441fc",
+          "tiffs_verified": 507,
+          "decoded_views_by_status": {
+            "decoded_pixels_match": 1005,
+            "regenerated_from_verified_tiff": 1014,
+            "exact_file_bytes": 9
+          },
+          "annotation_rows": {
+            "arrow": 100,
+            "bow": 100,
+            "chestplate": 100,
+            "goddess_figure": 100,
+            "left_hand_item": 100,
+            "right_hand_item": 100,
+            "head": 160
+          },
+          "development_folds_verified": 10
+        },
+        "feature_code_sha256": "584083c1f92312e600b5372d56fae29eebda170e1bda7e32ac4534eec460880d",
+        "execution_source_sha256": "b99e75a1a9d7a0cd262d3a059acab7616d3a13b3699ef5ac4b4b412f1e44c05a",
+        "batch_size": 16,
+        "viT_l14_fixed_batch_size": 8,
+        "acknowledged_reused_internal_reserve": false,
+        "feature_cache": "disabled",
+        "verified_v18j_feature_dimensions": {
+          "dinov2_vits14": 3072,
+          "dinov2_vitb14_reg": 6144,
+          "dinov2_vitl14_reg": 8192,
+          "resnet50": 4096,
+          "convnext_base": 2048,
+          "fan_lbp": 4096,
+          "spatial_rootsift": 1280,
+          "surface_texture_chromaticity": 1382,
+          "chestplate_resnet50": 2048,
+          "chestplate_corridor_transformer": 4608
+        }
+      },
+      "incomplete": false,
+      "prediction_disagreements": 351,
+      "status": "DIFFERENCES"
+    },
+    "evaluate-reserve": {
+      "metric_tables": {
+        "metrics.csv": {
+          "missing_rows": [],
+          "additional_rows": [],
+          "missing_columns": [],
+          "missing_or_invalid_cells": [],
+          "compared_cells": 44,
+          "disagreements": 0
+        },
+        "per_ruler_metrics.csv": {
+          "missing_rows": [],
+          "additional_rows": [],
+          "missing_columns": [],
+          "missing_or_invalid_cells": [],
+          "compared_cells": 312,
+          "disagreements": 0
+        }
+      },
+      "metric_disagreements": 0,
+      "missing_variants": [],
+      "unexpected_variants": [],
+      "output_issues": [],
+      "missing_prediction_evidence": [],
+      "common": 388,
+      "missing": 0,
+      "additional": 0,
+      "missing_prediction_rows": [],
+      "additional_prediction_rows": [],
+      "missing_prediction_fields": [],
+      "by_profile": {
+        "V12_LOCKED": {
+          "predictions": 97,
+          "matching_top1": 97,
+          "matching_ordered_top3": 97
+        },
+        "V16_DINO_FIXED_50": {
+          "predictions": 97,
+          "matching_top1": 97,
+          "matching_ordered_top3": 97
+        },
+        "V18_H_TRI_DINO_SBL_50": {
+          "predictions": 97,
+          "matching_top1": 97,
+          "matching_ordered_top3": 96
+        },
+        "V18_J_FULL_BALANCED_HYBRID": {
+          "predictions": 97,
+          "matching_top1": 97,
+          "matching_ordered_top3": 93
+        }
+      },
+      "matching_top1": 388,
+      "matching_ordered_top3": 383,
+      "prediction_evidence": "top1_and_ordered_top3_required",
+      "execution_provenance": {
+        "stage": "evaluate-reserve",
+        "execution": {
+          "python": "3.13.5",
+          "platform": "Windows",
+          "packages": {
+            "numpy": "2.5.4",
+            "pandas": "3.1.0",
+            "scipy": "1.16.0",
+            "scikit-learn": "1.9.1",
+            "scikit-image": "0.26.0",
+            "opencv-python": "4.12.0.88",
+            "Pillow": "13.0.0",
+            "joblib": "1.5.2",
+            "matplotlib": "3.10.3",
+            "torch": "2.7.1+cu118",
+            "torchvision": "0.22.1",
+            "threadpoolctl": "3.6.0"
+          },
+          "device": "cuda",
+          "machine": "AMD64",
+          "xformers_version": null,
+          "xformers_disabled": null,
+          "opencv_threads": 32,
+          "numerical_threadpools": [
+            {
+              "user_api": "blas",
+              "internal_api": "openblas",
+              "num_threads": 24,
+              "prefix": "libscipy_openblas",
+              "version": "0.3.34.106.0",
+              "threading_layer": "pthreads",
+              "architecture": "Haswell"
+            },
+            {
+              "user_api": "openmp",
+              "internal_api": "openmp",
+              "num_threads": 24,
+              "prefix": "libiomp",
+              "version": null
+            },
+            {
+              "user_api": "openmp",
+              "internal_api": "openmp",
+              "num_threads": 1,
+              "prefix": "libiomp",
+              "version": null
+            },
+            {
+              "user_api": "openmp",
+              "internal_api": "openmp",
+              "num_threads": 32,
+              "prefix": "vcomp",
+              "version": null
+            },
+            {
+              "user_api": "blas",
+              "internal_api": "openblas",
+              "num_threads": 24,
+              "prefix": "libscipy_openblas",
+              "version": "0.3.28",
+              "threading_layer": "pthreads",
+              "architecture": "Haswell"
+            }
+          ],
+          "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+          "compute_capability": [
+            8,
+            9
+          ],
+          "cuda_runtime": "11.8",
+          "nvidia_driver": [
+            "621.01"
+          ],
+          "cudnn": 90100,
+          "cudnn_benchmark": true,
+          "float32_matmul_precision": "high",
+          "cuda_matmul_allow_tf32": true,
+          "cudnn_allow_tf32": true,
+          "dense_amp": "float16",
+          "stored_features": "float32",
+          "torch_num_threads": 24
+        },
+        "historical_state_sha256": {
+          "resnet_sha": "6221ecfb7503373babab23666f6b5e7c4b91e48d88191b7df8e3c06efeba50cc",
+          "s14_sha": "190859844203f530e178165b42ed96c811144b0c1945d8b8e8306e68e468ab48",
+          "b14_sha": "69366bd19cee297e8423d5f0a6b08977330937d9d7def3112807724f761f10dc",
+          "l14_sha": "21ebe0563fe2cda934a7b7d966ebfa7213d6785b959a5185ecb743bb1e001115",
+          "cnx_sha": "2d032b6f04cf300a9507794a59e6cb2c49ed8243c6e8d3c1687f5adb934d0524"
+        },
+        "matched_state_sha256": {
+          "s14_sha": "190859844203f530e178165b42ed96c811144b0c1945d8b8e8306e68e468ab48",
+          "b14_sha": "69366bd19cee297e8423d5f0a6b08977330937d9d7def3112807724f761f10dc",
+          "resnet_sha": "6221ecfb7503373babab23666f6b5e7c4b91e48d88191b7df8e3c06efeba50cc",
+          "l14_sha": "21ebe0563fe2cda934a7b7d966ebfa7213d6785b959a5185ecb743bb1e001115",
+          "cnx_sha": "2d032b6f04cf300a9507794a59e6cb2c49ed8243c6e8d3c1687f5adb934d0524"
+        },
+        "checkpoint_sha256": {
+          "resnet50-11ad3fa6.pth": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+          "dinov2_vits14_pretrain.pth": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+          "dinov2_vitb14_reg4_pretrain.pth": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71",
+          "dinov2_vitl14_reg4_pretrain.pth": "36e4deffbaef061a2576705b0c36f93621e2ae20bf6274694821b0b492551b51",
+          "convnext_base-6075fbad.pth": "6075fbad31c688f9ed013922a59daf0fc2f4dc12e6e43bc01fa840c7bd1ca2cd"
+        },
+        "sources": {
+          "dinov2_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+          "dinov2_python_tree_sha256": "d5c0d30362498cecc2ab4956c9fdde1b0f96ae440e561e44211575a8d7d04e38"
+        },
+        "data_integrity": {
+          "frozen_split_sha256": "295629959934fe16cba364a3c24d6dfa4c88c8caa96c1a3beb177baa93c441fc",
+          "tiffs_verified": 507,
+          "decoded_views_by_status": {
+            "decoded_pixels_match": 1005,
+            "regenerated_from_verified_tiff": 1014,
+            "exact_file_bytes": 9
+          },
+          "annotation_rows": {
+            "arrow": 100,
+            "bow": 100,
+            "chestplate": 100,
+            "goddess_figure": 100,
+            "left_hand_item": 100,
+            "right_hand_item": 100,
+            "head": 160
+          },
+          "development_folds_verified": 10
+        },
+        "feature_code_sha256": "584083c1f92312e600b5372d56fae29eebda170e1bda7e32ac4534eec460880d",
+        "execution_source_sha256": "b99e75a1a9d7a0cd262d3a059acab7616d3a13b3699ef5ac4b4b412f1e44c05a",
+        "batch_size": 16,
+        "viT_l14_fixed_batch_size": 8,
+        "acknowledged_reused_internal_reserve": true,
+        "feature_cache": "disabled",
+        "verified_v18j_feature_dimensions": {
+          "dinov2_vits14": 3072,
+          "dinov2_vitb14_reg": 6144,
+          "dinov2_vitl14_reg": 8192,
+          "resnet50": 4096,
+          "convnext_base": 2048,
+          "fan_lbp": 4096,
+          "spatial_rootsift": 1280,
+          "surface_texture_chromaticity": 1382,
+          "chestplate_resnet50": 2048,
+          "chestplate_corridor_transformer": 4608
+        }
+      },
+      "incomplete": false,
+      "prediction_disagreements": 5,
+      "status": "DIFFERENCES"
+    }
+  },
+  "prediction_disagreements": 356,
+  "metric_disagreements": 489,
+  "incomplete_experiments": [],
+  "exit_code": 3
+}

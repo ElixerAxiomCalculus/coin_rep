@@ -1,0 +1,30 @@
+{
+  "validated_development_folds": 10,
+  "v18j_development": {
+    "accuracy_mean": 0.6682926829268293,
+    "accuracy_std": 0.03235731502785754,
+    "balanced_accuracy_mean": 0.5719065965567514,
+    "balanced_accuracy_std": 0.03961472255474772,
+    "macro_precision_mean": 0.5009398264888182,
+    "macro_precision_std": 0.04919566695648481,
+    "macro_recall_mean": 0.5719065965567514,
+    "macro_recall_std": 0.03961472255474772,
+    "macro_f1_mean": 0.5051828907199022,
+    "macro_f1_std": 0.03463324694639365,
+    "top3_accuracy_mean": 0.8931707317073171,
+    "top3_accuracy_std": 0.01633316943589944
+  },
+  "v18j_reserve": {
+    "correct_top1": 74,
+    "correct_top3": 91,
+    "n_specimens": 97,
+    "accuracy": 0.7628865979381443,
+    "top3_accuracy": 0.9381443298969072,
+    "macro_f1_present_classes": 0.6404266368552084,
+    "classes_with_true_support": 14,
+    "macro_f1_all18": 0.4981096064429398,
+    "balanced_accuracy_present_classes": 0.6756079027355623,
+    "accuracy_wilson_95_low": 0.6692591230575402,
+    "accuracy_wilson_95_high": 0.8364852463360335
+  }
+}

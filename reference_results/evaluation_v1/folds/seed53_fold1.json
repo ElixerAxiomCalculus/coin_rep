@@ -1,0 +1,23 @@
+{
+  "seed": 53,
+  "fold": 1,
+  "split_sha256": "295629959934fe16cba364a3c24d6dfa4c88c8caa96c1a3beb177baa93c441fc",
+  "elapsed_sec": 24.81,
+  "metadata": {
+    "sift_descriptors": 30000,
+    "chest_annotations": 35,
+    "bow_annotations": 35,
+    "chest_prior_xyxy": [
+      41.626014709472656,
+      33.99458312988281,
+      90.18970489501953,
+      80.30352020263672
+    ],
+    "legend_box_xyxy": [
+      37.626014709472656,
+      40.94092559814453,
+      121.68022155761719,
+      106.13550567626953
+    ]
+  }
+}

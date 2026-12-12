@@ -1,0 +1,98 @@
+{
+  "location": "unrelated Windows temporary directory, allowlisted files only",
+  "no_image_feature_extraction_or_training": true,
+  "checks": {
+    "verify_package": {
+      "exit_code": 0,
+      "command_arguments_path_redacted": [
+        "python",
+        "-B",
+        "reproduce.py",
+        "verify-package"
+      ]
+    },
+    "verify_source": {
+      "exit_code": 0,
+      "command_arguments_path_redacted": [
+        "python",
+        "-B",
+        "reproduce.py",
+        "verify-source"
+      ]
+    },
+    "unit_tests": {
+      "exit_code": 0,
+      "command_arguments_path_redacted": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0
+    },
+    "verify_data": {
+      "exit_code": 0,
+      "command_arguments_path_redacted": [
+        "python",
+        "-B",
+        "reproduce.py",
+        "verify-data",
+        "--data-dir",
+        "<ACQUIRED_TIFF_DIR>",
+        "--prepared-dir",
+        "<PREPARED_IMAGE_DIR>"
+      ]
+    },
+    "verify_reference": {
+      "exit_code": 0,
+      "command_arguments_path_redacted": [
+        "python",
+        "-B",
+        "reproduce.py",
+        "verify-reference-results"
+      ]
+    },
+    "compare_final_against_archive": {
+      "exit_code": 3,
+      "command_arguments_path_redacted": [
+        "python",
+        "-B",
+        "reproduce.py",
+        "compare-results",
+        "--run-dir",
+        "verification/final_frozen/runs",
+        "--comparison-stages",
+        "evaluate-stage2",
+        "evaluate-reserve",
+        "--output-dir",
+        "generated/portable-archive"
+      ],
+      "generated_reports_byte_identical": true
+    },
+    "compare_final_against_earlier": {
+      "exit_code": 3,
+      "command_arguments_path_redacted": [
+        "python",
+        "-B",
+        "reproduce.py",
+        "compare-results",
+        "--run-dir",
+        "verification/final_frozen/runs",
+        "--comparison-stages",
+        "evaluate-stage2",
+        "evaluate-reserve",
+        "--output-dir",
+        "generated/portable-earlier",
+        "--baseline-run-dir",
+        "verification/clean_runs"
+      ],
+      "generated_reports_byte_identical": true
+    }
+  }
+}

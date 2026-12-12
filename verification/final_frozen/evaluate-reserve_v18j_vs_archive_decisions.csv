@@ -1,0 +1,5 @@
+seed,fold,specimen_id,true_category,baseline_prediction,final_prediction,baseline_correct,final_correct,baseline_top3,final_top3
+,,G0078_2800cc3bf9ec,Chandragupta II,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Chandragupta III | Kumaragupta I,Chandragupta II | Kumaragupta I | Chandragupta III
+,,G0286_00738c6820ac,Jayagupta,Vishnugupta,Vishnugupta,0,0,Vishnugupta | Jayagupta | Vainyagupta,Vishnugupta | Jayagupta | Chandragupta III
+,,G0397_9abe1f8d427f,Narasimhagupta II,Narasimhagupta I,Narasimhagupta I,0,0,Narasimhagupta I | Narasimhagupta II | Chandragupta II,Narasimhagupta I | Narasimhagupta II | Skandagupta
+,,G0453_11e3a352fb57,Skandagupta,Skandagupta,Skandagupta,1,1,Skandagupta | Chandragupta II | Narasimhagupta I,Skandagupta | Narasimhagupta I | Chandragupta II

@@ -1,0 +1,14 @@
+{
+  "python": "3.13.5",
+  "torch_import_version": "2.7.1+cu118",
+  "torchvision_import_version": "0.22.1+cpu",
+  "cuda_runtime": "11.8",
+  "cudnn_version": 90100,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "numpy": "2.5.4",
+  "opencv": "4.12.0",
+  "opencv_numpy_requirements": [
+    "numpy<2.0; python_version < \"3.9\"",
+    "numpy<2.3.0,>=2; python_version >= \"3.9\""
+  ]
+}

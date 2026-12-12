@@ -1,0 +1,14 @@
+repository: https://github.com/ElixerAxiomCalculus/coin
+research_branch: feature/v18-cuda-transformer-fusion
+research_commit: 92278dca496b6fb44d576eece968008cafb55acc
+research_commit_date: 2026-12-06T23:33:27+05:30
+research_commit_subject: docs(v18): update README and add V18 report with comparison to V16
+remote_branch_tip_verified: 92278dca496b6fb44d576eece968008cafb55acc
+local_checkout_branch_observed: main
+local_checkout_commit_observed: 1b8a2007a66c0af5d2a2b40480801d674927cc83
+local_checkout_existing_changes: two tracked deletions under Features Engineering v2/final_research/production_model/
+git_root: user-supplied Experiments checkout (absolute workstation path omitted)
+extraction: selected paths via git archive from an isolated temporary bare repository
+frozen_split_canonical_sha256: 295629959934fe16cba364a3c24d6dfa4c88c8caa96c1a3beb177baa93c441fc
+frozen_split_git_blob_bytes_sha256: 62fb6fe645775ee8afcbe83bda00fafd24fc3361f5bc96165ce9a84d536baebb
+frozen_split_windows_archive_bytes_sha256: 1f026fe3bf65cd4160fba34759e8b6ed392fb81e07bd10ef377f698c8e708ef7

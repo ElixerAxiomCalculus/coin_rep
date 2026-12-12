@@ -1,0 +1,3 @@
+seed,fold,specimen_id,true_category,baseline_prediction,final_prediction,baseline_correct,final_correct,baseline_top3,final_top3
+11,2,G0092_f6dca4a8eb21,Chandragupta II,Chandragupta II,Chandragupta II,1,1,Chandragupta II | Skandagupta | Kumaragupta I,Chandragupta II | Skandagupta | Chandragupta III
+53,2,G0505_e7e034d49032,Vishnugupta,Kumaragupta III,Kumaragupta III,0,0,Kumaragupta III | Ghatotkachagupta | Narasimhagupta II,Kumaragupta III | Narasimhagupta II | Ghatotkachagupta
