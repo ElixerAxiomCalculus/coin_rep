@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: "Use this draft citation to review the proposed software creators for version 1.0.0. Creator approval is pending."
+message: "Please cite this software using the metadata below."
 title: Numismatically informed dual-view feature fusion for ruler attribution of low-resolution Gupta Archer coins
 type: software
 version: 1.0.0
+license: MIT
 repository-code: https://github.com/ElixerAxiomCalculus/coin_rep
 abstract: >-
   Reproduction package for ruler attribution of low-resolution Gupta Archer coins. It

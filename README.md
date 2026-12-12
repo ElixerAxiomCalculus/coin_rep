@@ -182,5 +182,5 @@ Figure 1 uses data acquired from the original dataset. Run `generate-figures --a
 
 ## Citation and rights
 
-Use [CITATION.cff](CITATION.cff) for the proposed package citation. The final Zenodo creator list and software licence are subject to author approval. [Licensing and third-party notices](LICENSING.md) explains the options and materials covered. No dataset images, external checkpoint weights or DINOv2 source are included.
+Use [CITATION.cff](CITATION.cff) to cite this package. The authors approved the MIT licence for the original project software. [Licensing and third-party notices](LICENSING.md) describes the scope of that approval. No dataset images, external checkpoint weights or DINOv2 source are included.
 

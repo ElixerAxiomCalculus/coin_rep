@@ -1,8 +1,8 @@
 # Licence and distribution permissions
 
-MIT is the proposed licence for the original project software in version 1.0.0. Author approval and confirmation of the copyright holders are pending. No new licence grant has been made.
+The authors approved the MIT licence for the original project software in version 1.0.0. The licence text and copyright notice are in [LICENSE](LICENSE).
 
-Distribution permission for the packaged anatomical annotations, labelled metadata, prediction records and artwork is pending. The proposed software creators and Zenodo metadata are also pending approval. The GitHub release and Zenodo deposit are separate publication steps.
+The authors approved distribution of the packaged anatomical annotations, labelled metadata, prediction records and artwork with this package. They also approved the software creators and Zenodo metadata. The MIT licence covers the original project software. Third-party materials retain their applicable terms.
 
 ## Third-party notices
 

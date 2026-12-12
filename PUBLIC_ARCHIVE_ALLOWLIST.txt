@@ -40,6 +40,7 @@ Image Processing/enhancement_study/variant_manifest.csv
 Image Processing/pipeline_v2.py
 Image Processing/src/realesrgan_compat.py
 Image Processing/src/super_resolution.py
+LICENSE
 LICENSING.md
 PACKAGE_CHECKSUMS.sha256
 PATCH_NOTES.md
