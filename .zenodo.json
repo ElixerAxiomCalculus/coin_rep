@@ -1,6 +1,7 @@
 {
   "title": "Numismatically informed dual-view feature fusion for ruler attribution of low-resolution Gupta Archer coins",
   "upload_type": "software",
+  "license": "mit",
   "version": "1.0.0",
   "creators": [
     {
